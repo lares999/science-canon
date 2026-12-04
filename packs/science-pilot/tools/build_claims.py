@@ -30,7 +30,7 @@ import re
 import sys
 from pathlib import Path
 
-RAW = "data/raw/science-pilot"
+RAW = "packs/science-pilot/sources"
 
 CLAIMS = [
     {

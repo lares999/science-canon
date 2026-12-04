@@ -1,9 +1,9 @@
 {
   "contract": "visvarupa.exchange/1",
   "canon": "science",
-  "generated": "2026-12-04T11:05:39Z",
-  "records": 4,
+  "generated": "2026-12-04T12:04:58Z",
+  "records": 1,
   "file": "science-2026-12-04.jsonl",
-  "sha256": "9ddc30f8fca8fc88c86334eea2895f3f41129dc8d3ea65bf00244e7df8b785d9",
+  "sha256": "920117afa77b546ec1b34fa5cdc404520157839ee6a6632de11846c90582b532",
   "url": "https://github.com/lares999/science-canon/raw/main/exchange/out/science-2026-12-04.jsonl"
 }

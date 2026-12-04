@@ -21,6 +21,11 @@ it can point at one.
 
 ## 2. Bundle
 
+One bundle covers the whole canon: `publish.py --all` collects every `bridges.jsonl`
+under `packs/` and exports only the relations that cross a canon boundary. A relation
+whose two ends are both local is internal and is not sent — the other canon would
+ignore it anyway.
+
 A bundle is two files:
 
 ```

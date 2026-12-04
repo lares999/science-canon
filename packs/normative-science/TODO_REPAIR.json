@@ -1,11 +1,6 @@
 {
-  "count": 3,
+  "count": 2,
   "items": [
-    {
-      "id": "norm:publish-aggregation",
-      "kind": "pipeline",
-      "note": "exchange/publish.py exports one pack at a time. A canon-wide bundle must collect the bridges.jsonl of every pack; until then the normative relations stay internal."
-    },
     {
       "id": "norm:indian-metrology",
       "kind": "relation-gap",

@@ -53,7 +53,7 @@ def norm(s: str) -> str:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--pack", default="packs/normative-science")
-    ap.add_argument("--raw", default="data/raw/normative-science")
+    ap.add_argument("--raw", default="packs/normative-science/sources")
     args = ap.parse_args()
 
     pack = Path(args.pack)

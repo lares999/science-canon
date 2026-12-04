@@ -1,0 +1,20 @@
+{
+  "sources": [
+    {
+      "url": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt",
+      "title": "Fundamental Physical Constants --- Complete Listing, 2022 CODATA adjustment",
+      "retrieved": "2026-12-04",
+      "bytes": 40801,
+      "sha256": "77fb90e66c40db3e6eb16630bc9c88e4c7c8beddbe5e71be406f2f26e3f67e67",
+      "note": "The seven lines in codata-defining.txt are the exact rows for the seven SI defining constants, extracted from this file and whitespace-folded."
+    },
+    {
+      "url": "https://physics.nist.gov/cuu/Units/current.html",
+      "title": "Definitions of SI Base Units",
+      "retrieved": "2026-12-04",
+      "bytes": 89637,
+      "sha256": "09ddea4cf43113b0393dddb322c71d977ca191cd10b6b2b79fd164362236fbf0",
+      "note": "si-definitions.txt holds the seven definitions as extracted from this page: HTML tags stripped, whitespace folded."
+    }
+  ]
+}

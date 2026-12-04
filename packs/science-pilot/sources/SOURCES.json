@@ -1,0 +1,33 @@
+{
+  "note": "Public-domain editions used to verify every claim. These are the exact bytes the build checks against; the canonical copies stay in data/raw/ (gitignored).",
+  "sources": [
+    {
+      "file": "thibaut_sulvasutras_1875.txt",
+      "url": "https://archive.org/download/biostor-281230/biostor-281230_djvu.txt",
+      "author": "George Thibaut",
+      "died": 1914,
+      "sha256": "472ef13d1603f4907f5747d21cc29bb1cb008b587e00e2fd259228838ab1cba5"
+    },
+    {
+      "file": "burgess_suryasiddhanta_1860.txt",
+      "url": "https://archive.org/download/bub_gb_AhXKVWQ_1ZsC/bub_gb_AhXKVWQ_1ZsC_djvu.txt",
+      "author": "Ebenezer Burgess",
+      "died": 1870,
+      "sha256": "d0f7f27bb43b35a877afc9825193b0749edec7bb33f0caad8d42f0add6099571"
+    },
+    {
+      "file": "todhunter_euclid_1872.txt",
+      "url": "https://en.wikisource.org/wiki/The_Elements_of_Euclid_for_the_Use_of_Schools_and_Colleges/Book_I",
+      "author": "Isaac Todhunter",
+      "died": 1884,
+      "sha256": "5d548565a03b7fdbf548f1a0ac73c4faf4a7c239c020f632af88b96feaaf5dd0"
+    },
+    {
+      "file": "herschel_outlines_1893.txt",
+      "url": "https://archive.org/download/outlinesofastron00hersuoft/outlinesofastron00hersuoft_djvu.txt",
+      "author": "John F. W. Herschel",
+      "died": 1871,
+      "sha256": "ad273cd4da93d41b0ca4f74dd55bf0057b937a6e272c03236db4def3df2b929e"
+    }
+  ]
+}

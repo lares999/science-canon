@@ -1,0 +1,7 @@
+hyperfine transition frequency of Cs-133 9 192 631 770 (exact) Hz
+speed of light in vacuum 299 792 458 (exact) m s^-1
+Planck constant 6.626 070 15 e-34 (exact) J Hz^-1
+elementary charge 1.602 176 634 e-19 (exact) C
+Boltzmann constant 1.380 649 e-23 (exact) J K^-1
+Avogadro constant 6.022 140 76 e23 (exact) mol^-1
+luminous efficacy 683 (exact) lm W^-1
