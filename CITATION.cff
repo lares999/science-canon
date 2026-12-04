@@ -1,0 +1,7 @@
+CFF-version: 1.2.0
+message: "If you use this canon, cite it as below."
+title: "Science Canon"
+abstract: "A canon of scientific claims, built with the same engine as the Visvarupa Sacred Texts canon and independent of it. Claims are quoted verbatim from public-domain editions and linked by typed relations; cross-canon relations travel as hash-verified exchange bundles."
+type: software
+license: MIT
+repository-code: "https://github.com/lares999/science-canon"
