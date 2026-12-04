@@ -174,7 +174,7 @@ class Checker:
         text = rec.get("en")
         if not src or not text:
             return
-        path = Path("data/raw/normative-science") / src
+        path = self.root / "sources" / src
         if not path.exists():
             self.review(f"{where}: source {src} not fetched locally, quote not re-checked")
             return
