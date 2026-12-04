@@ -1,0 +1,5012 @@
+{
+  "contract": "visvarupa.hubs/1",
+  "hubs": [
+    {
+      "id": "canon:concept/abhasa",
+      "keys": [
+        "Ābhāsa"
+      ],
+      "kind": "concept",
+      "label": "Ābhāsa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/abhava",
+      "keys": [
+        "Abhāva"
+      ],
+      "kind": "concept",
+      "label": "Abhāva",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "trika",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/abhaya",
+      "keys": [
+        "Abhaya"
+      ],
+      "kind": "concept",
+      "label": "Abhaya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "upan"
+      ]
+    },
+    {
+      "id": "canon:concept/abhimana",
+      "keys": [
+        "Abhimāna"
+      ],
+      "kind": "concept",
+      "label": "Abhimāna",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "upan"
+      ]
+    },
+    {
+      "id": "canon:concept/abhyasa",
+      "keys": [
+        "Abhyāsa"
+      ],
+      "kind": "concept",
+      "label": "Abhyāsa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "gita",
+        "mbh",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/adharma",
+      "keys": [
+        "Adharma"
+      ],
+      "kind": "concept",
+      "label": "Adharma",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/adhvan",
+      "keys": [
+        "Adhvan"
+      ],
+      "kind": "concept",
+      "label": "Adhvan",
+      "origin": "auto-cross-text",
+      "packs": [
+        "trika",
+        "veda",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/adhyasa",
+      "keys": [
+        "Adhyāsa"
+      ],
+      "kind": "concept",
+      "label": "Adhyāsa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/adhyatma",
+      "keys": [
+        "Adhyātma"
+      ],
+      "kind": "concept",
+      "label": "Adhyātma",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/advaita",
+      "keys": [
+        "Advaita"
+      ],
+      "kind": "concept",
+      "label": "Advaita",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi"
+      ]
+    },
+    {
+      "id": "canon:concept/ahamkara",
+      "keys": [
+        "Ahaṃkāra"
+      ],
+      "kind": "concept",
+      "label": "Ahaṃkāra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/ahimsa",
+      "keys": [
+        "Ahiṃsā"
+      ],
+      "kind": "concept",
+      "label": "Ahiṃsā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/aikagrya",
+      "keys": [
+        "Aikāgrya"
+      ],
+      "kind": "concept",
+      "label": "Aikāgrya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/ajnana",
+      "keys": [
+        "Ajñāna"
+      ],
+      "kind": "concept",
+      "label": "Ajñāna",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "gita",
+        "mbh",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/akasha",
+      "keys": [
+        "Ākāśa"
+      ],
+      "kind": "concept",
+      "label": "Ākāśa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "trika",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/akshara",
+      "keys": [
+        "Akṣara"
+      ],
+      "kind": "concept",
+      "label": "Akṣara",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "gita",
+        "mbh",
+        "upan"
+      ]
+    },
+    {
+      "id": "canon:concept/alasya",
+      "keys": [
+        "Ālasya"
+      ],
+      "kind": "concept",
+      "label": "Ālasya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/ananda",
+      "keys": [
+        "Ānanda"
+      ],
+      "kind": "concept",
+      "label": "Ānanda",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "trika",
+        "upan",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/anrishamsya",
+      "keys": [
+        "Ānṛśaṃsya"
+      ],
+      "kind": "concept",
+      "label": "Ānṛśaṃsya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/anrita",
+      "keys": [
+        "Anṛta"
+      ],
+      "kind": "concept",
+      "label": "Anṛta",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "upan"
+      ]
+    },
+    {
+      "id": "canon:concept/anugraha",
+      "keys": [
+        "Anugraha"
+      ],
+      "kind": "concept",
+      "label": "Anugraha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/apas",
+      "keys": [
+        "Āpas"
+      ],
+      "kind": "concept",
+      "label": "Āpas",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/artha",
+      "keys": [
+        "Artha"
+      ],
+      "kind": "concept",
+      "label": "Artha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/asanga",
+      "keys": [
+        "Asaṅga"
+      ],
+      "kind": "concept",
+      "label": "Asaṅga",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/asat",
+      "keys": [
+        "Asat"
+      ],
+      "kind": "concept",
+      "label": "Asat",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/atman",
+      "keys": [
+        "ātman",
+        "ātmā",
+        "ātma"
+      ],
+      "kind": "concept",
+      "label": "Ātman",
+      "origin": "curated",
+      "packs": [
+        "ashta",
+        "gita",
+        "mbh",
+        "ram",
+        "upan",
+        "veda",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/avatara",
+      "keys": [
+        "Avatāra"
+      ],
+      "kind": "concept",
+      "label": "Avatāra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "gita"
+      ]
+    },
+    {
+      "id": "canon:concept/avidya",
+      "keys": [
+        "Avidyā"
+      ],
+      "kind": "concept",
+      "label": "Avidyā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "upan",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/ayudha",
+      "keys": [
+        "Āyudha"
+      ],
+      "kind": "concept",
+      "label": "Āyudha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/ayus",
+      "keys": [
+        "Āyus"
+      ],
+      "kind": "concept",
+      "label": "Āyus",
+      "origin": "auto-cross-text",
+      "packs": [
+        "veda",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/bandha",
+      "keys": [
+        "Bandha"
+      ],
+      "kind": "concept",
+      "label": "Bandha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/bhakti",
+      "keys": [
+        "Bhakti"
+      ],
+      "kind": "concept",
+      "label": "Bhakti",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "gita",
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/bhava",
+      "keys": [
+        "Bhāva"
+      ],
+      "kind": "concept",
+      "label": "Bhāva",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/bhavana",
+      "keys": [
+        "Bhāvanā"
+      ],
+      "kind": "concept",
+      "label": "Bhāvanā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/bhikshu",
+      "keys": [
+        "Bhikṣu"
+      ],
+      "kind": "concept",
+      "label": "Bhikṣu",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/bhoga",
+      "keys": [
+        "Bhoga"
+      ],
+      "kind": "concept",
+      "label": "Bhoga",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/bhranti",
+      "keys": [
+        "Bhrānti"
+      ],
+      "kind": "concept",
+      "label": "Bhrānti",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi"
+      ]
+    },
+    {
+      "id": "canon:concept/bhuta",
+      "keys": [
+        "Bhūta"
+      ],
+      "kind": "concept",
+      "label": "Bhūta",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/brahmacharya",
+      "keys": [
+        "Brahmacarya"
+      ],
+      "kind": "concept",
+      "label": "Brahmacarya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/brahmahatya",
+      "keys": [
+        "Brahmahatyā"
+      ],
+      "kind": "concept",
+      "label": "Brahmahatyā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/brahman",
+      "keys": [
+        "brahman",
+        "brahma"
+      ],
+      "kind": "concept",
+      "label": "Brahman",
+      "origin": "curated",
+      "packs": [
+        "ashta",
+        "gita",
+        "mbh",
+        "upan",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/buddhi",
+      "keys": [
+        "Buddhi"
+      ],
+      "kind": "concept",
+      "label": "Buddhi",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "gita",
+        "mbh",
+        "trika",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/chaitanya",
+      "keys": [
+        "Caitanya"
+      ],
+      "kind": "concept",
+      "label": "Caitanya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/chiti",
+      "keys": [
+        "Citi"
+      ],
+      "kind": "concept",
+      "label": "Citi",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "trika",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/chitta",
+      "keys": [
+        "Citta"
+      ],
+      "kind": "concept",
+      "label": "Citta",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/daiva",
+      "keys": [
+        "Daiva"
+      ],
+      "kind": "concept",
+      "label": "Daiva",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/dana",
+      "keys": [
+        "Dāna"
+      ],
+      "kind": "concept",
+      "label": "Dāna",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh",
+        "ram",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/daya",
+      "keys": [
+        "Dayā"
+      ],
+      "kind": "concept",
+      "label": "Dayā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/dharma",
+      "keys": [
+        "dharma"
+      ],
+      "kind": "concept",
+      "label": "Dharma",
+      "origin": "curated",
+      "packs": [
+        "ashta",
+        "devi",
+        "gita",
+        "mbh",
+        "ram",
+        "upan"
+      ]
+    },
+    {
+      "id": "canon:concept/dhriti",
+      "keys": [
+        "Dhṛti"
+      ],
+      "kind": "concept",
+      "label": "Dhṛti",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/dhyana",
+      "keys": [
+        "Dhyāna"
+      ],
+      "kind": "concept",
+      "label": "Dhyāna",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "gita",
+        "mbh",
+        "upan",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/diksha",
+      "keys": [
+        "Dīkṣā"
+      ],
+      "kind": "concept",
+      "label": "Dīkṣā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/drishya",
+      "keys": [
+        "Dṛśya"
+      ],
+      "kind": "concept",
+      "label": "Dṛśya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/duhkha",
+      "keys": [
+        "Duḥkha"
+      ],
+      "kind": "concept",
+      "label": "Duḥkha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/dvandva",
+      "keys": [
+        "Dvandva"
+      ],
+      "kind": "concept",
+      "label": "Dvandva",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/dvesha",
+      "keys": [
+        "Dveṣa"
+      ],
+      "kind": "concept",
+      "label": "Dveṣa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/ekagrata",
+      "keys": [
+        "Ekāgratā"
+      ],
+      "kind": "concept",
+      "label": "Ekāgratā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/guna",
+      "keys": [
+        "Guṇa"
+      ],
+      "kind": "concept",
+      "label": "Guṇa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "mbh",
+        "upan",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/gunatita",
+      "keys": [
+        "Guṇātīta"
+      ],
+      "kind": "concept",
+      "label": "Guṇātīta",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/guru",
+      "keys": [
+        "Guru"
+      ],
+      "kind": "concept",
+      "label": "Guru",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "trika",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/himsa",
+      "keys": [
+        "Hiṃsā"
+      ],
+      "kind": "concept",
+      "label": "Hiṃsā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/hridaya",
+      "keys": [
+        "Hṛdaya"
+      ],
+      "kind": "concept",
+      "label": "Hṛdaya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/indriya",
+      "keys": [
+        "Indriya"
+      ],
+      "kind": "concept",
+      "label": "Indriya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "upan",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/ishvara",
+      "keys": [
+        "Īśvara"
+      ],
+      "kind": "concept",
+      "label": "Īśvara",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "gita",
+        "trika",
+        "upan",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/jagrat",
+      "keys": [
+        "Jāgrat"
+      ],
+      "kind": "concept",
+      "label": "Jāgrat",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/janman",
+      "keys": [
+        "Janman"
+      ],
+      "kind": "concept",
+      "label": "Janman",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/japa",
+      "keys": [
+        "Japa"
+      ],
+      "kind": "concept",
+      "label": "Japa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/jati",
+      "keys": [
+        "Jāti"
+      ],
+      "kind": "concept",
+      "label": "Jāti",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/jiva",
+      "keys": [
+        "Jīva"
+      ],
+      "kind": "concept",
+      "label": "Jīva",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/jivanmukti",
+      "keys": [
+        "Jīvanmukti"
+      ],
+      "kind": "concept",
+      "label": "Jīvanmukti",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/jnana",
+      "keys": [
+        "Jñāna"
+      ],
+      "kind": "concept",
+      "label": "Jñāna",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "gita",
+        "mbh",
+        "ram",
+        "trika",
+        "veda",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/kaivalya",
+      "keys": [
+        "Kaivalya"
+      ],
+      "kind": "concept",
+      "label": "Kaivalya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/kalpa",
+      "keys": [
+        "Kalpa"
+      ],
+      "kind": "concept",
+      "label": "Kalpa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/kama",
+      "keys": [
+        "Kāma"
+      ],
+      "kind": "concept",
+      "label": "Kāma",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "mbh",
+        "ram",
+        "upan",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/karman",
+      "keys": [
+        "karman",
+        "karma"
+      ],
+      "kind": "concept",
+      "label": "Karma",
+      "origin": "curated",
+      "packs": [
+        "ashta",
+        "devi",
+        "gita",
+        "mbh",
+        "ram",
+        "upan",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/karmayoga",
+      "keys": [
+        "Karmayoga"
+      ],
+      "kind": "concept",
+      "label": "Karmayoga",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/kirti",
+      "keys": [
+        "Kīrti"
+      ],
+      "kind": "concept",
+      "label": "Kīrti",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/klesha",
+      "keys": [
+        "Kleśa"
+      ],
+      "kind": "concept",
+      "label": "Kleśa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/krama",
+      "keys": [
+        "Krama"
+      ],
+      "kind": "concept",
+      "label": "Krama",
+      "origin": "auto-cross-text",
+      "packs": [
+        "trika",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/krodha",
+      "keys": [
+        "Krodha"
+      ],
+      "kind": "concept",
+      "label": "Krodha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh",
+        "ram",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/kshama",
+      "keys": [
+        "Kṣamā"
+      ],
+      "kind": "concept",
+      "label": "Kṣamā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/kshatradharma",
+      "keys": [
+        "Kṣatradharma"
+      ],
+      "kind": "concept",
+      "label": "Kṣatradharma",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/kshetra",
+      "keys": [
+        "Kṣetra"
+      ],
+      "kind": "concept",
+      "label": "Kṣetra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/laya",
+      "keys": [
+        "Laya"
+      ],
+      "kind": "concept",
+      "label": "Laya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi"
+      ]
+    },
+    {
+      "id": "canon:concept/lobha",
+      "keys": [
+        "Lobha"
+      ],
+      "kind": "concept",
+      "label": "Lobha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "mbh",
+        "ram",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/maitri",
+      "keys": [
+        "Maitrī"
+      ],
+      "kind": "concept",
+      "label": "Maitrī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/mamatva",
+      "keys": [
+        "Mamatva"
+      ],
+      "kind": "concept",
+      "label": "Mamatva",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi"
+      ]
+    },
+    {
+      "id": "canon:concept/manas",
+      "keys": [
+        "Manas"
+      ],
+      "kind": "concept",
+      "label": "Manas",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "gita",
+        "trika",
+        "upan",
+        "veda",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/maya",
+      "keys": [
+        "māyā"
+      ],
+      "kind": "concept",
+      "label": "Māyā",
+      "origin": "curated",
+      "packs": [
+        "ashta",
+        "devi",
+        "gita",
+        "mbh",
+        "ram",
+        "trika",
+        "upan",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/moha",
+      "keys": [
+        "Moha"
+      ],
+      "kind": "concept",
+      "label": "Moha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "mbh",
+        "ram",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/moksha",
+      "keys": [
+        "mokṣa",
+        "mukti"
+      ],
+      "kind": "concept",
+      "label": "Mokṣa",
+      "origin": "curated",
+      "packs": [
+        "ashta",
+        "devi",
+        "gita",
+        "mbh",
+        "ram",
+        "upan"
+      ]
+    },
+    {
+      "id": "canon:concept/naishkarmya",
+      "keys": [
+        "Naiṣkarmya"
+      ],
+      "kind": "concept",
+      "label": "Naiṣkarmya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/naraka",
+      "keys": [
+        "Naraka"
+      ],
+      "kind": "concept",
+      "label": "Naraka",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/nidra",
+      "keys": [
+        "Nidrā"
+      ],
+      "kind": "concept",
+      "label": "Nidrā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/nirodha",
+      "keys": [
+        "Nirodha"
+      ],
+      "kind": "concept",
+      "label": "Nirodha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/nirvikalpa",
+      "keys": [
+        "Nirvikalpa"
+      ],
+      "kind": "concept",
+      "label": "Nirvikalpa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/nivritti",
+      "keys": [
+        "Nivṛtti"
+      ],
+      "kind": "concept",
+      "label": "Nivṛtti",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "mbh",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/papa",
+      "keys": [
+        "Pāpa"
+      ],
+      "kind": "concept",
+      "label": "Pāpa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/paramatman",
+      "keys": [
+        "Paramātman"
+      ],
+      "kind": "concept",
+      "label": "Paramātman",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/parinama",
+      "keys": [
+        "Pariṇāma"
+      ],
+      "kind": "concept",
+      "label": "Pariṇāma",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/pashu",
+      "keys": [
+        "Paśu"
+      ],
+      "kind": "concept",
+      "label": "Paśu",
+      "origin": "auto-cross-text",
+      "packs": [
+        "trika",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/prakasha",
+      "keys": [
+        "Prakāśa"
+      ],
+      "kind": "concept",
+      "label": "Prakāśa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/prakriti",
+      "keys": [
+        "prakṛti"
+      ],
+      "kind": "concept",
+      "label": "Prakṛti",
+      "origin": "curated",
+      "packs": [
+        "ashta",
+        "devi",
+        "gita",
+        "mbh",
+        "trika",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/pramana",
+      "keys": [
+        "Pramāṇa"
+      ],
+      "kind": "concept",
+      "label": "Pramāṇa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/prana",
+      "keys": [
+        "Prāṇa"
+      ],
+      "kind": "concept",
+      "label": "Prāṇa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "gita",
+        "mbh",
+        "ram",
+        "upan",
+        "veda",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/pranayama",
+      "keys": [
+        "Prāṇāyāma"
+      ],
+      "kind": "concept",
+      "label": "Prāṇāyāma",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/prasada",
+      "keys": [
+        "Prasāda"
+      ],
+      "kind": "concept",
+      "label": "Prasāda",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "upan",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/pratibha",
+      "keys": [
+        "Pratibhā"
+      ],
+      "kind": "concept",
+      "label": "Pratibhā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "trika",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/prayashchitta",
+      "keys": [
+        "Prāyaścitta"
+      ],
+      "kind": "concept",
+      "label": "Prāyaścitta",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/prithivi",
+      "keys": [
+        "Pṛthivī"
+      ],
+      "kind": "concept",
+      "label": "Pṛthivī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "trika",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/punarjanma",
+      "keys": [
+        "Punarjanma"
+      ],
+      "kind": "concept",
+      "label": "Punarjanma",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "upan"
+      ]
+    },
+    {
+      "id": "canon:concept/punya",
+      "keys": [
+        "Puṇya"
+      ],
+      "kind": "concept",
+      "label": "Puṇya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "mbh",
+        "ram",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/purusha",
+      "keys": [
+        "puruṣa"
+      ],
+      "kind": "concept",
+      "label": "Puruṣa",
+      "origin": "curated",
+      "packs": [
+        "ashta",
+        "gita",
+        "mbh",
+        "trika",
+        "upan",
+        "veda",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/purushartha",
+      "keys": [
+        "Puruṣārtha"
+      ],
+      "kind": "concept",
+      "label": "Puruṣārtha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/purushottama",
+      "keys": [
+        "Puruṣottama"
+      ],
+      "kind": "concept",
+      "label": "Puruṣottama",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/rajadharma",
+      "keys": [
+        "Rājadharma"
+      ],
+      "kind": "concept",
+      "label": "Rājadharma",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/rajas",
+      "keys": [
+        "Rajas"
+      ],
+      "kind": "concept",
+      "label": "Rajas",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "gita",
+        "mbh",
+        "ram",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/rati",
+      "keys": [
+        "Rati"
+      ],
+      "kind": "concept",
+      "label": "Rati",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/rita",
+      "keys": [
+        "ṛta",
+        "ṛta, dharma"
+      ],
+      "kind": "concept",
+      "label": "Ṛta",
+      "origin": "curated",
+      "packs": [
+        "upan",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/sadhana",
+      "keys": [
+        "Sādhana"
+      ],
+      "kind": "concept",
+      "label": "Sādhana",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/sakhya",
+      "keys": [
+        "Sakhya"
+      ],
+      "kind": "concept",
+      "label": "Sakhya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ram",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/samadhi",
+      "keys": [
+        "Samādhi"
+      ],
+      "kind": "concept",
+      "label": "Samādhi",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "gita",
+        "upan",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/samatva",
+      "keys": [
+        "Samatva"
+      ],
+      "kind": "concept",
+      "label": "Samatva",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/samhara",
+      "keys": [
+        "Saṃhāra"
+      ],
+      "kind": "concept",
+      "label": "Saṃhāra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/samkhya",
+      "keys": [
+        "Sāṃkhya"
+      ],
+      "kind": "concept",
+      "label": "Sāṃkhya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/samnyasa",
+      "keys": [
+        "Saṃnyāsa"
+      ],
+      "kind": "concept",
+      "label": "Saṃnyāsa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/samsara",
+      "keys": [
+        "Saṃsāra"
+      ],
+      "kind": "concept",
+      "label": "Saṃsāra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/samshaya",
+      "keys": [
+        "Saṃśaya"
+      ],
+      "kind": "concept",
+      "label": "Saṃśaya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/samskara",
+      "keys": [
+        "Saṃskāra"
+      ],
+      "kind": "concept",
+      "label": "Saṃskāra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/sanga",
+      "keys": [
+        "Saṅga"
+      ],
+      "kind": "concept",
+      "label": "Saṅga",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/sankocha",
+      "keys": [
+        "Saṅkoca"
+      ],
+      "kind": "concept",
+      "label": "Saṅkoca",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/sattva",
+      "keys": [
+        "Sattva"
+      ],
+      "kind": "concept",
+      "label": "Sattva",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "gita",
+        "mbh",
+        "ram",
+        "trika",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/satya",
+      "keys": [
+        "Satya"
+      ],
+      "kind": "concept",
+      "label": "Satya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "gita",
+        "mbh",
+        "ram",
+        "upan",
+        "veda",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/shabda",
+      "keys": [
+        "Śabda"
+      ],
+      "kind": "concept",
+      "label": "Śabda",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/shakti",
+      "keys": [
+        "śakti"
+      ],
+      "kind": "concept",
+      "label": "Śakti",
+      "origin": "curated",
+      "packs": [
+        "devi",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/shanti",
+      "keys": [
+        "Śānti"
+      ],
+      "kind": "concept",
+      "label": "Śānti",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/sharana",
+      "keys": [
+        "Śaraṇa"
+      ],
+      "kind": "concept",
+      "label": "Śaraṇa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/sharanagati",
+      "keys": [
+        "Śaraṇāgati"
+      ],
+      "kind": "concept",
+      "label": "Śaraṇāgati",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "gita",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/shastra",
+      "keys": [
+        "Śāstra"
+      ],
+      "kind": "concept",
+      "label": "Śāstra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/shatru",
+      "keys": [
+        "Śatru"
+      ],
+      "kind": "concept",
+      "label": "Śatru",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/shaucha",
+      "keys": [
+        "Śauca"
+      ],
+      "kind": "concept",
+      "label": "Śauca",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "ram",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/shoka",
+      "keys": [
+        "Śoka"
+      ],
+      "kind": "concept",
+      "label": "Śoka",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi"
+      ]
+    },
+    {
+      "id": "canon:concept/shravana",
+      "keys": [
+        "Śravaṇa"
+      ],
+      "kind": "concept",
+      "label": "Śravaṇa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/siddhi",
+      "keys": [
+        "Siddhi"
+      ],
+      "kind": "concept",
+      "label": "Siddhi",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/smarana",
+      "keys": [
+        "Smaraṇa"
+      ],
+      "kind": "concept",
+      "label": "Smaraṇa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "gita"
+      ]
+    },
+    {
+      "id": "canon:concept/smriti",
+      "keys": [
+        "Smṛti"
+      ],
+      "kind": "concept",
+      "label": "Smṛti",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/sneha",
+      "keys": [
+        "Sneha"
+      ],
+      "kind": "concept",
+      "label": "Sneha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/spanda",
+      "keys": [
+        "spanda"
+      ],
+      "kind": "concept",
+      "label": "Spanda",
+      "origin": "curated",
+      "packs": [
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/srishti",
+      "keys": [
+        "Sṛṣṭi"
+      ],
+      "kind": "concept",
+      "label": "Sṛṣṭi",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "trika",
+        "upan"
+      ]
+    },
+    {
+      "id": "canon:concept/sthitaprajna",
+      "keys": [
+        "Sthitaprajña"
+      ],
+      "kind": "concept",
+      "label": "Sthitaprajña",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/sukha",
+      "keys": [
+        "Sukha"
+      ],
+      "kind": "concept",
+      "label": "Sukha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "mbh",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/sukshma",
+      "keys": [
+        "Sūkṣma"
+      ],
+      "kind": "concept",
+      "label": "Sūkṣma",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/sushupti",
+      "keys": [
+        "Suṣupti"
+      ],
+      "kind": "concept",
+      "label": "Suṣupti",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/svabhava",
+      "keys": [
+        "Svabhāva"
+      ],
+      "kind": "concept",
+      "label": "Svabhāva",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/svachchanda",
+      "keys": [
+        "Svacchanda"
+      ],
+      "kind": "concept",
+      "label": "Svacchanda",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/svadharma",
+      "keys": [
+        "Svadharma"
+      ],
+      "kind": "concept",
+      "label": "Svadharma",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/svadhyaya",
+      "keys": [
+        "Svādhyāya"
+      ],
+      "kind": "concept",
+      "label": "Svādhyāya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "upan",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/svapna",
+      "keys": [
+        "Svapna"
+      ],
+      "kind": "concept",
+      "label": "Svapna",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "trika",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/svarga",
+      "keys": [
+        "Svarga"
+      ],
+      "kind": "concept",
+      "label": "Svarga",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/svarupa",
+      "keys": [
+        "Svarūpa"
+      ],
+      "kind": "concept",
+      "label": "Svarūpa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "trika",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/svatantrya",
+      "keys": [
+        "Svātantrya"
+      ],
+      "kind": "concept",
+      "label": "Svātantrya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "mbh",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/tamas",
+      "keys": [
+        "Tamas"
+      ],
+      "kind": "concept",
+      "label": "Tamas",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "gita",
+        "mbh",
+        "ram",
+        "trika",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/tapas",
+      "keys": [
+        "Tapas"
+      ],
+      "kind": "concept",
+      "label": "Tapas",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "gita",
+        "mbh",
+        "ram",
+        "upan",
+        "veda",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/tejas",
+      "keys": [
+        "Tejas"
+      ],
+      "kind": "concept",
+      "label": "Tejas",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "mbh",
+        "ram",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/triguna",
+      "keys": [
+        "Triguṇa"
+      ],
+      "kind": "concept",
+      "label": "Triguṇa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "gita"
+      ]
+    },
+    {
+      "id": "canon:concept/trishna",
+      "keys": [
+        "Tṛṣṇā"
+      ],
+      "kind": "concept",
+      "label": "Tṛṣṇā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/turiya",
+      "keys": [
+        "Turīya"
+      ],
+      "kind": "concept",
+      "label": "Turīya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "trika",
+        "upan"
+      ]
+    },
+    {
+      "id": "canon:concept/tyaga",
+      "keys": [
+        "Tyāga"
+      ],
+      "kind": "concept",
+      "label": "Tyāga",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "gita",
+        "mbh",
+        "upan"
+      ]
+    },
+    {
+      "id": "canon:concept/upeksha",
+      "keys": [
+        "Upekṣā"
+      ],
+      "kind": "concept",
+      "label": "Upekṣā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/vairagya",
+      "keys": [
+        "Vairāgya"
+      ],
+      "kind": "concept",
+      "label": "Vairāgya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "gita",
+        "mbh",
+        "upan",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/varna",
+      "keys": [
+        "Varṇa"
+      ],
+      "kind": "concept",
+      "label": "Varṇa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "gita"
+      ]
+    },
+    {
+      "id": "canon:concept/varta",
+      "keys": [
+        "Vārtā"
+      ],
+      "kind": "concept",
+      "label": "Vārtā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/vasana",
+      "keys": [
+        "Vāsanā"
+      ],
+      "kind": "concept",
+      "label": "Vāsanā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/vibhuti",
+      "keys": [
+        "Vibhūti"
+      ],
+      "kind": "concept",
+      "label": "Vibhūti",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/vichara",
+      "keys": [
+        "Vicāra"
+      ],
+      "kind": "concept",
+      "label": "Vicāra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/vidya",
+      "keys": [
+        "Vidyā"
+      ],
+      "kind": "concept",
+      "label": "Vidyā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "trika",
+        "upan"
+      ]
+    },
+    {
+      "id": "canon:concept/vijnana",
+      "keys": [
+        "Vijñāna"
+      ],
+      "kind": "concept",
+      "label": "Vijñāna",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "gita"
+      ]
+    },
+    {
+      "id": "canon:concept/vikalpa",
+      "keys": [
+        "Vikalpa"
+      ],
+      "kind": "concept",
+      "label": "Vikalpa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "trika",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/vikshepa",
+      "keys": [
+        "Vikṣepa"
+      ],
+      "kind": "concept",
+      "label": "Vikṣepa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/vimarsha",
+      "keys": [
+        "Vimarśa"
+      ],
+      "kind": "concept",
+      "label": "Vimarśa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/vishaya",
+      "keys": [
+        "Viṣaya"
+      ],
+      "kind": "concept",
+      "label": "Viṣaya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/vishvarupa",
+      "keys": [
+        "Viśvarūpa"
+      ],
+      "kind": "concept",
+      "label": "Viśvarūpa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/viveka",
+      "keys": [
+        "Viveka"
+      ],
+      "kind": "concept",
+      "label": "Viveka",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "upan",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/vritti",
+      "keys": [
+        "Vṛtti"
+      ],
+      "kind": "concept",
+      "label": "Vṛtti",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "devi",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/yajna",
+      "keys": [
+        "yajña"
+      ],
+      "kind": "concept",
+      "label": "Yajña",
+      "origin": "curated",
+      "packs": [
+        "devi",
+        "gita",
+        "mbh",
+        "ram",
+        "upan",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/yoga",
+      "keys": [
+        "yoga"
+      ],
+      "kind": "concept",
+      "label": "Yoga",
+      "origin": "curated",
+      "packs": [
+        "ashta",
+        "gita",
+        "mbh",
+        "ram",
+        "upan",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:person/abhimanyu",
+      "keys": [
+        "Abhimanyu"
+      ],
+      "kind": "person",
+      "label": "Abhimanyu",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/aditi",
+      "keys": [
+        "Aditi"
+      ],
+      "kind": "person",
+      "label": "Aditi",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "ram",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/agni",
+      "keys": [
+        "agni"
+      ],
+      "kind": "person",
+      "label": "Agni",
+      "origin": "curated",
+      "packs": [
+        "devi",
+        "mbh",
+        "ram",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/ahalya",
+      "keys": [
+        "Ahalyā"
+      ],
+      "kind": "person",
+      "label": "Ahalyā",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/ajamidha",
+      "keys": [
+        "Ajamīḍha"
+      ],
+      "kind": "person",
+      "label": "Ajamīḍha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/ambarisha",
+      "keys": [
+        "Ambarīṣa"
+      ],
+      "kind": "person",
+      "label": "Ambarīṣa",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/angada",
+      "keys": [
+        "Aṅgada"
+      ],
+      "kind": "person",
+      "label": "Aṅgada",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/arjuna",
+      "keys": [
+        "Arjuna"
+      ],
+      "kind": "person",
+      "label": "Arjuna",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh"
+      ],
+      "split": {
+        "ram:person/arjuna": "the Rāmāyaṇa's Arjuna is Kārtavīrya Arjuna (Uttara), not the Pāṇḍava"
+      }
+    },
+    {
+      "id": "canon:person/aruna",
+      "keys": [
+        "Aruṇa"
+      ],
+      "kind": "person",
+      "label": "Aruṇa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/asamamja",
+      "keys": [
+        "Asamaṃjā"
+      ],
+      "kind": "person",
+      "label": "Asamaṃjā",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/ashtavakra",
+      "keys": [
+        "Aṣṭāvakra"
+      ],
+      "kind": "person",
+      "label": "Aṣṭāvakra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/ashvapati",
+      "keys": [
+        "Aśvapati"
+      ],
+      "kind": "person",
+      "label": "Aśvapati",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/bhagiratha",
+      "keys": [
+        "Bhagīratha"
+      ],
+      "kind": "person",
+      "label": "Bhagīratha",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/bhima",
+      "keys": [
+        "Bhīma"
+      ],
+      "kind": "person",
+      "label": "Bhīma",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh"
+      ],
+      "split": {
+        "devi:person/bhima-devi": "Bhīmā is a foretold form of the Devī (Devī Māhātmya 11.48), not the Pāṇḍava Bhīma"
+      }
+    },
+    {
+      "id": "canon:person/bhishma",
+      "keys": [
+        "Bhīṣma"
+      ],
+      "kind": "person",
+      "label": "Bhīṣma",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/brihadratha",
+      "keys": [
+        "Bṛhadratha"
+      ],
+      "kind": "person",
+      "label": "Bṛhadratha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "ram",
+        "upan"
+      ]
+    },
+    {
+      "id": "canon:person/daksha",
+      "keys": [
+        "Dakṣa"
+      ],
+      "kind": "person",
+      "label": "Dakṣa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/damana",
+      "keys": [
+        "Damana"
+      ],
+      "kind": "person",
+      "label": "Damana",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/dasharatha",
+      "keys": [
+        "Daśaratha"
+      ],
+      "kind": "person",
+      "label": "Daśaratha",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/devala",
+      "keys": [
+        "Devala"
+      ],
+      "kind": "person",
+      "label": "Devala",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/dhritarashtra",
+      "keys": [
+        "Dhṛtarāṣṭra"
+      ],
+      "kind": "person",
+      "label": "Dhṛtarāṣṭra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/dilipa",
+      "keys": [
+        "Dilīpa"
+      ],
+      "kind": "person",
+      "label": "Dilīpa",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/diti",
+      "keys": [
+        "Diti"
+      ],
+      "kind": "person",
+      "label": "Diti",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/drona",
+      "keys": [
+        "Droṇa"
+      ],
+      "kind": "person",
+      "label": "Droṇa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/drupada",
+      "keys": [
+        "Drupada"
+      ],
+      "kind": "person",
+      "label": "Drupada",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/durmukha",
+      "keys": [
+        "Durmukha"
+      ],
+      "kind": "person",
+      "label": "Durmukha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/duryodhana",
+      "keys": [
+        "Duryodhana"
+      ],
+      "kind": "person",
+      "label": "Duryodhana",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/dushana",
+      "keys": [
+        "Dūṣaṇa"
+      ],
+      "kind": "person",
+      "label": "Dūṣaṇa",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/dvivida",
+      "keys": [
+        "Dvivida"
+      ],
+      "kind": "person",
+      "label": "Dvivida",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/galava",
+      "keys": [
+        "Gālava"
+      ],
+      "kind": "person",
+      "label": "Gālava",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/gamdharvi",
+      "keys": [
+        "Gaṃdharvī"
+      ],
+      "kind": "person",
+      "label": "Gaṃdharvī",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/garga",
+      "keys": [
+        "Garga"
+      ],
+      "kind": "person",
+      "label": "Garga",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/gargya",
+      "keys": [
+        "Gārgya"
+      ],
+      "kind": "person",
+      "label": "Gārgya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "ram",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/garuda",
+      "keys": [
+        "Garuḍa"
+      ],
+      "kind": "person",
+      "label": "Garuḍa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/gautama",
+      "keys": [
+        "Gautama"
+      ],
+      "kind": "person",
+      "label": "Gautama",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ram",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/gritsamada",
+      "keys": [
+        "Gṛtsamada"
+      ],
+      "kind": "person",
+      "label": "Gṛtsamada",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/guha",
+      "keys": [
+        "Guha"
+      ],
+      "kind": "person",
+      "label": "Guha",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/hanuman",
+      "keys": [
+        "hanūmat",
+        "hanumat",
+        "hanumān",
+        "hanūmān"
+      ],
+      "kind": "person",
+      "label": "Hanumān",
+      "origin": "curated",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/hiranyagarbha",
+      "keys": [
+        "Hiraṇyagarbha"
+      ],
+      "kind": "person",
+      "label": "Hiraṇyagarbha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/ikshvaku",
+      "keys": [
+        "Ikṣvāku"
+      ],
+      "kind": "person",
+      "label": "Ikṣvāku",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/indra",
+      "keys": [
+        "indra"
+      ],
+      "kind": "person",
+      "label": "Indra",
+      "origin": "curated",
+      "packs": [
+        "devi",
+        "mbh",
+        "ram",
+        "upan",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/indrajit",
+      "keys": [
+        "Indrajit"
+      ],
+      "kind": "person",
+      "label": "Indrajit",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/jambavan",
+      "keys": [
+        "jāmbavat",
+        "jāmbavān"
+      ],
+      "kind": "person",
+      "label": "Jāmbavān",
+      "origin": "curated",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/janaka",
+      "keys": [
+        "Janaka"
+      ],
+      "kind": "person",
+      "label": "Janaka",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "mbh",
+        "ram",
+        "upan"
+      ]
+    },
+    {
+      "id": "canon:person/jatayus",
+      "keys": [
+        "Jaṭāyus"
+      ],
+      "kind": "person",
+      "label": "Jaṭāyus",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/kaikeyi",
+      "keys": [
+        "Kaikeyī"
+      ],
+      "kind": "person",
+      "label": "Kaikeyī",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/kaitabha",
+      "keys": [
+        "Kaiṭabha"
+      ],
+      "kind": "person",
+      "label": "Kaiṭabha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/kapila",
+      "keys": [
+        "Kapila"
+      ],
+      "kind": "person",
+      "label": "Kapila",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/karala",
+      "keys": [
+        "Karāla"
+      ],
+      "kind": "person",
+      "label": "Karāla",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/kardama",
+      "keys": [
+        "Kardama"
+      ],
+      "kind": "person",
+      "label": "Kardama",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/karna",
+      "keys": [
+        "Karṇa"
+      ],
+      "kind": "person",
+      "label": "Karṇa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/kausalya",
+      "keys": [
+        "Kausalyā"
+      ],
+      "kind": "person",
+      "label": "Kausalyā",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/keshin",
+      "keys": [
+        "Keśin"
+      ],
+      "kind": "person",
+      "label": "Keśin",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/khara",
+      "keys": [
+        "Khara"
+      ],
+      "kind": "person",
+      "label": "Khara",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/krishna",
+      "keys": [
+        "kṛṣṇa",
+        "śrīkṛṣṇa",
+        "sri krishna",
+        "vāsudeva"
+      ],
+      "kind": "person",
+      "label": "Kṛṣṇa",
+      "origin": "curated",
+      "packs": [
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/kubera",
+      "keys": [
+        "Kubera"
+      ],
+      "kind": "person",
+      "label": "Kubera",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/kumbhakarna",
+      "keys": [
+        "Kumbhakarṇa"
+      ],
+      "kind": "person",
+      "label": "Kumbhakarṇa",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/kumuda",
+      "keys": [
+        "Kumuda"
+      ],
+      "kind": "person",
+      "label": "Kumuda",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/kushika",
+      "keys": [
+        "Kuśika"
+      ],
+      "kind": "person",
+      "label": "Kuśika",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/lakshmana",
+      "keys": [
+        "Lakṣmaṇa"
+      ],
+      "kind": "person",
+      "label": "Lakṣmaṇa",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/maheshvari",
+      "keys": [
+        "Māheśvarī"
+      ],
+      "kind": "person",
+      "label": "Māheśvarī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/mahodara",
+      "keys": [
+        "Mahodara"
+      ],
+      "kind": "person",
+      "label": "Mahodara",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/mandodari",
+      "keys": [
+        "Mandodarī"
+      ],
+      "kind": "person",
+      "label": "Mandodarī",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/manibhadra",
+      "keys": [
+        "Maṇibhadra"
+      ],
+      "kind": "person",
+      "label": "Maṇibhadra",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/manthara",
+      "keys": [
+        "Mantharā"
+      ],
+      "kind": "person",
+      "label": "Mantharā",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/maricha",
+      "keys": [
+        "Mārīca"
+      ],
+      "kind": "person",
+      "label": "Mārīca",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/marichi",
+      "keys": [
+        "Marīci"
+      ],
+      "kind": "person",
+      "label": "Marīci",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/markandeya",
+      "keys": [
+        "Mārkaṇḍeya"
+      ],
+      "kind": "person",
+      "label": "Mārkaṇḍeya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/matali",
+      "keys": [
+        "Mātali"
+      ],
+      "kind": "person",
+      "label": "Mātali",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/mudgala",
+      "keys": [
+        "Mudgala"
+      ],
+      "kind": "person",
+      "label": "Mudgala",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/nachiketa",
+      "keys": [
+        "Nāciketa"
+      ],
+      "kind": "person",
+      "label": "Nāciketa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "upan"
+      ]
+    },
+    {
+      "id": "canon:person/nahusha",
+      "keys": [
+        "Nahuṣa"
+      ],
+      "kind": "person",
+      "label": "Nahuṣa",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/nalakubara",
+      "keys": [
+        "Nalakūbara"
+      ],
+      "kind": "person",
+      "label": "Nalakūbara",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/narada",
+      "keys": [
+        "nārada"
+      ],
+      "kind": "person",
+      "label": "Nārada",
+      "origin": "curated",
+      "packs": [
+        "mbh",
+        "ram",
+        "upan"
+      ]
+    },
+    {
+      "id": "canon:person/nikumbha",
+      "keys": [
+        "Nikuṃbha"
+      ],
+      "kind": "person",
+      "label": "Nikuṃbha",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/nishada",
+      "keys": [
+        "Niṣāda"
+      ],
+      "kind": "person",
+      "label": "Niṣāda",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/parameshthi",
+      "keys": [
+        "Parameṣṭhī"
+      ],
+      "kind": "person",
+      "label": "Parameṣṭhī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/parashara",
+      "keys": [
+        "Parāśara"
+      ],
+      "kind": "person",
+      "label": "Parāśara",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/parashurama",
+      "keys": [
+        "paraśurāma",
+        "jāmadagnya"
+      ],
+      "kind": "person",
+      "label": "Paraśurāma",
+      "origin": "curated",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/parva",
+      "keys": [
+        "Parva"
+      ],
+      "kind": "person",
+      "label": "Parva",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/parvati",
+      "keys": [
+        "Pārvatī"
+      ],
+      "kind": "person",
+      "label": "Pārvatī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/pracheta",
+      "keys": [
+        "Pracetā"
+      ],
+      "kind": "person",
+      "label": "Pracetā",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/prahasta",
+      "keys": [
+        "Prahasta"
+      ],
+      "kind": "person",
+      "label": "Prahasta",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/pratardana",
+      "keys": [
+        "Pratardana"
+      ],
+      "kind": "person",
+      "label": "Pratardana",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "upan"
+      ]
+    },
+    {
+      "id": "canon:person/pururavas",
+      "keys": [
+        "Purūravas"
+      ],
+      "kind": "person",
+      "label": "Purūravas",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/raka",
+      "keys": [
+        "Rākā"
+      ],
+      "kind": "person",
+      "label": "Rākā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/rama",
+      "keys": [
+        "rāma",
+        "dāśarathi"
+      ],
+      "kind": "person",
+      "label": "Rāma",
+      "origin": "curated",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/rambha",
+      "keys": [
+        "Rambhā"
+      ],
+      "kind": "person",
+      "label": "Rambhā",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/ravana",
+      "keys": [
+        "Rāvaṇa"
+      ],
+      "kind": "person",
+      "label": "Rāvaṇa",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/richika",
+      "keys": [
+        "Ṛcīka"
+      ],
+      "kind": "person",
+      "label": "Ṛcīka",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/rohini",
+      "keys": [
+        "Rohiṇī"
+      ],
+      "kind": "person",
+      "label": "Rohiṇī",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/sagara",
+      "keys": [
+        "Sāgara"
+      ],
+      "kind": "person",
+      "label": "Sāgara",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/sahadeva",
+      "keys": [
+        "Sahadeva"
+      ],
+      "kind": "person",
+      "label": "Sahadeva",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/sampati",
+      "keys": [
+        "Saṃpāti"
+      ],
+      "kind": "person",
+      "label": "Saṃpāti",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/samudra",
+      "keys": [
+        "Samudra"
+      ],
+      "kind": "person",
+      "label": "Samudra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/sanatkumara",
+      "keys": [
+        "Sanatkumāra"
+      ],
+      "kind": "person",
+      "label": "Sanatkumāra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "upan"
+      ]
+    },
+    {
+      "id": "canon:person/sanjaya",
+      "keys": [
+        "Sañjaya"
+      ],
+      "kind": "person",
+      "label": "Sañjaya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/shachi",
+      "keys": [
+        "Śacī"
+      ],
+      "kind": "person",
+      "label": "Śacī",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/shaibya",
+      "keys": [
+        "Śaibya"
+      ],
+      "kind": "person",
+      "label": "Śaibya",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/shambara",
+      "keys": [
+        "Śaṃbara"
+      ],
+      "kind": "person",
+      "label": "Śaṃbara",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/sharabha",
+      "keys": [
+        "Śarabha"
+      ],
+      "kind": "person",
+      "label": "Śarabha",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/shatrughna",
+      "keys": [
+        "Śatrughna"
+      ],
+      "kind": "person",
+      "label": "Śatrughna",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/shesha",
+      "keys": [
+        "Śeṣa"
+      ],
+      "kind": "person",
+      "label": "Śeṣa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/shiva",
+      "keys": [
+        "śiva",
+        "maheśvara",
+        "mahādeva",
+        "rudra"
+      ],
+      "kind": "person",
+      "label": "Śiva",
+      "origin": "curated",
+      "packs": [
+        "ashta",
+        "devi",
+        "mbh",
+        "ram",
+        "trika",
+        "upan",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/shukra",
+      "keys": [
+        "Śukra"
+      ],
+      "kind": "person",
+      "label": "Śukra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/shurpanakha",
+      "keys": [
+        "Śūrpaṇakhā"
+      ],
+      "kind": "person",
+      "label": "Śūrpaṇakhā",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/shvan",
+      "keys": [
+        "Śvan"
+      ],
+      "kind": "person",
+      "label": "Śvan",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/shvetaketu",
+      "keys": [
+        "Śvetaketu"
+      ],
+      "kind": "person",
+      "label": "Śvetaketu",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "upan"
+      ]
+    },
+    {
+      "id": "canon:person/sita",
+      "keys": [
+        "Sītā"
+      ],
+      "kind": "person",
+      "label": "Sītā",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ],
+      "split": {
+        "veda:person/sita": "the Vedic Sītā is the Furrow, a goddess of the ploughed field"
+      }
+    },
+    {
+      "id": "canon:person/skamda",
+      "keys": [
+        "Skaṃda"
+      ],
+      "kind": "person",
+      "label": "Skaṃda",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/soma",
+      "keys": [
+        "Soma"
+      ],
+      "kind": "person",
+      "label": "Soma",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/subahu",
+      "keys": [
+        "Subāhu"
+      ],
+      "kind": "person",
+      "label": "Subāhu",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/sugriva",
+      "keys": [
+        "Sugrīva"
+      ],
+      "kind": "person",
+      "label": "Sugrīva",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ],
+      "split": {
+        "devi:person/sugriva-duta": "the Devī Māhātmya's Sugrīva is Śumbha's asura messenger (5.57), not the vānara king"
+      }
+    },
+    {
+      "id": "canon:person/sumda",
+      "keys": [
+        "Suṃda"
+      ],
+      "kind": "person",
+      "label": "Suṃda",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/sumitra",
+      "keys": [
+        "Sumitrā"
+      ],
+      "kind": "person",
+      "label": "Sumitrā",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/surya",
+      "keys": [
+        "Sūrya"
+      ],
+      "kind": "person",
+      "label": "Sūrya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh",
+        "ram",
+        "veda",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:person/sushena",
+      "keys": [
+        "Suṣeṇa"
+      ],
+      "kind": "person",
+      "label": "Suṣeṇa",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/tara",
+      "keys": [
+        "Tārā"
+      ],
+      "kind": "person",
+      "label": "Tārā",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/tarkshya",
+      "keys": [
+        "Tārkṣya"
+      ],
+      "kind": "person",
+      "label": "Tārkṣya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/trijata",
+      "keys": [
+        "Trijaṭā"
+      ],
+      "kind": "person",
+      "label": "Trijaṭā",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/trita",
+      "keys": [
+        "Trita"
+      ],
+      "kind": "person",
+      "label": "Trita",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/tvashtri",
+      "keys": [
+        "Tvāṣṭrī"
+      ],
+      "kind": "person",
+      "label": "Tvāṣṭrī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/uchchaihshrava",
+      "keys": [
+        "Uccaiḥśravā"
+      ],
+      "kind": "person",
+      "label": "Uccaiḥśravā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/uddalaka",
+      "keys": [
+        "Uddālaka"
+      ],
+      "kind": "person",
+      "label": "Uddālaka",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/valin",
+      "keys": [
+        "Vālin"
+      ],
+      "kind": "person",
+      "label": "Vālin",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/valmiki",
+      "keys": [
+        "Vālmīki"
+      ],
+      "kind": "person",
+      "label": "Vālmīki",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/vasishtha",
+      "keys": [
+        "vasiṣṭha"
+      ],
+      "kind": "person",
+      "label": "Vasiṣṭha",
+      "origin": "curated",
+      "packs": [
+        "mbh",
+        "ram",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/vayu",
+      "keys": [
+        "Vāyu"
+      ],
+      "kind": "person",
+      "label": "Vāyu",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh",
+        "ram",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/vibhishana",
+      "keys": [
+        "Vibhīṣaṇa"
+      ],
+      "kind": "person",
+      "label": "Vibhīṣaṇa",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/vinata",
+      "keys": [
+        "Vinatā"
+      ],
+      "kind": "person",
+      "label": "Vinatā",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/virochana",
+      "keys": [
+        "Virocana"
+      ],
+      "kind": "person",
+      "label": "Virocana",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "upan"
+      ]
+    },
+    {
+      "id": "canon:person/virupaksha",
+      "keys": [
+        "Virūpākṣa"
+      ],
+      "kind": "person",
+      "label": "Virūpākṣa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/vishnu",
+      "keys": [
+        "viṣṇu"
+      ],
+      "kind": "person",
+      "label": "Viṣṇu",
+      "origin": "curated",
+      "packs": [
+        "ashta",
+        "devi",
+        "mbh",
+        "ram",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/vishvakarman",
+      "keys": [
+        "Viśvakarman"
+      ],
+      "kind": "person",
+      "label": "Viśvakarman",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/vishvamitra",
+      "keys": [
+        "viśvāmitra"
+      ],
+      "kind": "person",
+      "label": "Viśvāmitra",
+      "origin": "curated",
+      "packs": [
+        "mbh",
+        "ram",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/vishvavasu",
+      "keys": [
+        "Viśvāvasu"
+      ],
+      "kind": "person",
+      "label": "Viśvāvasu",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/vivasvan",
+      "keys": [
+        "Vivasvān"
+      ],
+      "kind": "person",
+      "label": "Vivasvān",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/vritra",
+      "keys": [
+        "Vṛtra"
+      ],
+      "kind": "person",
+      "label": "Vṛtra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/vyasa",
+      "keys": [
+        "vyāsa",
+        "kṛṣṇa dvaipāyana",
+        "bādarāyaṇa"
+      ],
+      "kind": "person",
+      "label": "Vyāsa",
+      "origin": "curated",
+      "packs": [
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/yajnavalkya",
+      "keys": [
+        "Yājñavalkya"
+      ],
+      "kind": "person",
+      "label": "Yājñavalkya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "upan",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/yudhishthira",
+      "keys": [
+        "Yudhiṣṭhira"
+      ],
+      "kind": "person",
+      "label": "Yudhiṣṭhira",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:place/anga",
+      "keys": [
+        "Aṅga"
+      ],
+      "kind": "place",
+      "label": "Aṅga",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/ayodhya",
+      "keys": [
+        "ayodhyā"
+      ],
+      "kind": "place",
+      "label": "Ayodhyā",
+      "origin": "curated",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/chyavana",
+      "keys": [
+        "Cyavana"
+      ],
+      "kind": "place",
+      "label": "Cyavana",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/dandakaranya",
+      "keys": [
+        "daṇḍaka",
+        "daṇḍakāraṇya"
+      ],
+      "kind": "place",
+      "label": "Daṇḍakāraṇya",
+      "origin": "curated",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/ganga",
+      "keys": [
+        "gaṅgā"
+      ],
+      "kind": "place",
+      "label": "Gaṅgā",
+      "origin": "curated",
+      "packs": [
+        "devi",
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/godavari",
+      "keys": [
+        "Godāvarī"
+      ],
+      "kind": "place",
+      "label": "Godāvarī",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/gomati",
+      "keys": [
+        "Gomatī"
+      ],
+      "kind": "place",
+      "label": "Gomatī",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/hastinapura",
+      "keys": [
+        "hastināpura",
+        "hāstinapura"
+      ],
+      "kind": "place",
+      "label": "Hastināpura",
+      "origin": "curated",
+      "packs": [
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:place/himavat",
+      "keys": [
+        "Himavat"
+      ],
+      "kind": "place",
+      "label": "Himavat",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:place/jambudvipa",
+      "keys": [
+        "Jaṃbūdvīpa"
+      ],
+      "kind": "place",
+      "label": "Jaṃbūdvīpa",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/janasthana",
+      "keys": [
+        "Janasthāna"
+      ],
+      "kind": "place",
+      "label": "Janasthāna",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/kailasa",
+      "keys": [
+        "kailāsa"
+      ],
+      "kind": "place",
+      "label": "Kailāsa",
+      "origin": "curated",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/kashi",
+      "keys": [
+        "kāśī",
+        "vārāṇasī"
+      ],
+      "kind": "place",
+      "label": "Kāśī",
+      "origin": "curated",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/kishkindha",
+      "keys": [
+        "Kiṣkindhā"
+      ],
+      "kind": "place",
+      "label": "Kiṣkindhā",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/kosala",
+      "keys": [
+        "Kosala"
+      ],
+      "kind": "place",
+      "label": "Kosala",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/kshiroda",
+      "keys": [
+        "Kṣīroda"
+      ],
+      "kind": "place",
+      "label": "Kṣīroda",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/kurukshetra",
+      "keys": [
+        "kurukṣetra"
+      ],
+      "kind": "place",
+      "label": "Kurukṣetra",
+      "origin": "curated",
+      "packs": [
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:place/lanka",
+      "keys": [
+        "laṅkā"
+      ],
+      "kind": "place",
+      "label": "Laṅkā",
+      "origin": "curated",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/magadha",
+      "keys": [
+        "Magadha"
+      ],
+      "kind": "place",
+      "label": "Magadha",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/mahendra",
+      "keys": [
+        "Mahendra"
+      ],
+      "kind": "place",
+      "label": "Mahendra",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/malaya",
+      "keys": [
+        "Malaya"
+      ],
+      "kind": "place",
+      "label": "Malaya",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/mamdakini",
+      "keys": [
+        "Maṃdākinī"
+      ],
+      "kind": "place",
+      "label": "Maṃdākinī",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/mamdara",
+      "keys": [
+        "Maṃdara"
+      ],
+      "kind": "place",
+      "label": "Maṃdara",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/matsya",
+      "keys": [
+        "Matsya"
+      ],
+      "kind": "place",
+      "label": "Matsya",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/mithila",
+      "keys": [
+        "mithilā"
+      ],
+      "kind": "place",
+      "label": "Mithilā",
+      "origin": "curated",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/namdana",
+      "keys": [
+        "Naṃdana"
+      ],
+      "kind": "place",
+      "label": "Naṃdana",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:place/nandigrama",
+      "keys": [
+        "Nandigrāma"
+      ],
+      "kind": "place",
+      "label": "Nandigrāma",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/pampa",
+      "keys": [
+        "Pampā"
+      ],
+      "kind": "place",
+      "label": "Pampā",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/patala",
+      "keys": [
+        "Pātāla"
+      ],
+      "kind": "place",
+      "label": "Pātāla",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:place/prayaga",
+      "keys": [
+        "Prayāga"
+      ],
+      "kind": "place",
+      "label": "Prayāga",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/rishyamuka",
+      "keys": [
+        "Ṛśyamūka"
+      ],
+      "kind": "place",
+      "label": "Ṛśyamūka",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/svarga",
+      "keys": [
+        "Svarga"
+      ],
+      "kind": "place",
+      "label": "Svarga",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/tripura",
+      "keys": [
+        "Tripura"
+      ],
+      "kind": "place",
+      "label": "Tripura",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/vanaprastha",
+      "keys": [
+        "Vānaprastha"
+      ],
+      "kind": "place",
+      "label": "Vānaprastha",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/videha",
+      "keys": [
+        "Videha"
+      ],
+      "kind": "place",
+      "label": "Videha",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/vimdhya",
+      "keys": [
+        "Viṃdhya"
+      ],
+      "kind": "place",
+      "label": "Viṃdhya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:place/yamuna",
+      "keys": [
+        "Yamunā"
+      ],
+      "kind": "place",
+      "label": "Yamunā",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "desc": "Abhinavagupta's commentary on the Bhagavad Gītā (Kashmir recension) – the Trika reading of the Gītā",
+      "id": "canon:text/gitartha-sangraha",
+      "keys": [
+        "Gītārthasaṅgraha"
+      ],
+      "kind": "text",
+      "label": "Gītārthasaṅgraha",
+      "origin": "curated",
+      "packs": [
+        "gita",
+        "trika"
+      ]
+    }
+  ]
+}

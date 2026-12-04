@@ -1,0 +1,1068 @@
+{
+  "contract": "visvarupa.ontology/1",
+  "id": "core",
+  "notes": "Shared kinds/predicates. Packs extend via their own ontology.json {extends:'core', kinds:{}, predicates:{}}. Domain/range use kinds; 'verse' = a locus endpoint (implicit verse node from the spine); '*' = any.",
+  "kinds": {
+    "person": {
+      "classes": [
+        "human",
+        "deva",
+        "devi",
+        "asura",
+        "daitya",
+        "danava",
+        "rakshasa",
+        "vanara",
+        "riksha",
+        "naga",
+        "garuda",
+        "rishi",
+        "apsaras",
+        "gandharva",
+        "yaksha",
+        "kinnara",
+        "siddha",
+        "animal",
+        "bird",
+        "teacher",
+        "commentator",
+        "other"
+      ]
+    },
+    "group": {
+      "classes": [
+        "family",
+        "army",
+        "clan",
+        "assembly",
+        "order",
+        "people",
+        "class"
+      ]
+    },
+    "lineage": {
+      "classes": [
+        "vamsha",
+        "gotra",
+        "parampara",
+        "school"
+      ]
+    },
+    "place": {
+      "classes": [
+        "city",
+        "kingdom",
+        "region",
+        "river",
+        "mountain",
+        "forest",
+        "ashrama",
+        "tirtha",
+        "battlefield",
+        "island",
+        "ocean",
+        "loka",
+        "lake",
+        "cave",
+        "other"
+      ]
+    },
+    "object": {
+      "classes": [
+        "astra",
+        "weapon",
+        "bow",
+        "conch",
+        "chariot",
+        "jewel",
+        "vessel",
+        "garment",
+        "plant",
+        "other"
+      ]
+    },
+    "concept": {
+      "classes": [
+        "dharma",
+        "ethics",
+        "polity",
+        "metaphysics",
+        "ritual",
+        "yoga",
+        "cosmology",
+        "psychology",
+        "soteriology",
+        "aesthetics",
+        "grammar",
+        "other"
+      ]
+    },
+    "event": {
+      "classes": [
+        "birth",
+        "death",
+        "marriage",
+        "svayamvara",
+        "battle",
+        "duel",
+        "abduction",
+        "exile",
+        "coronation",
+        "sacrifice",
+        "game",
+        "journey",
+        "meeting",
+        "teaching",
+        "transformation",
+        "tapas",
+        "theft",
+        "war-day",
+        "awakening",
+        "healing",
+        "construction",
+        "destruction",
+        "captivity",
+        "assault",
+        "rescue",
+        "confession",
+        "other"
+      ]
+    },
+    "text": {
+      "classes": [
+        "scripture",
+        "embedded-text",
+        "commentary",
+        "treatise",
+        "hymn",
+        "other"
+      ],
+      "orphan_ok": true
+    },
+    "curse": {
+      "layer": 3
+    },
+    "boon": {
+      "layer": 3
+    },
+    "vow": {
+      "layer": 3,
+      "classes": [
+        "celibacy",
+        "revenge",
+        "truth",
+        "protection",
+        "abstention",
+        "renunciation",
+        "service",
+        "other"
+      ]
+    },
+    "conflict": {
+      "layer": 3
+    },
+    "dilemma": {
+      "notes": "modern-reader life dilemma (interpretive layer; basis usually editorial)"
+    },
+    "emotion": {
+      "notes": "felt/psychological state (interpretive layer)"
+    },
+    "story": {
+      "notes": "narrative episode spanning verses"
+    },
+    "theme": {},
+    "prophecy": {
+      "layer": 3,
+      "notes": "a foretelling (ākāśavāṇī, ṛṣi's prediction) that later events fulfil"
+    }
+  },
+  "predicates": {
+    "FATHER_OF": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person"
+      ],
+      "inverse_functional": true,
+      "group": "kinship"
+    },
+    "MOTHER_OF": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person"
+      ],
+      "inverse_functional": true,
+      "group": "kinship"
+    },
+    "DIVINE_FATHER_OF": {
+      "domain": [
+        "person",
+        "group"
+      ],
+      "range": [
+        "person"
+      ],
+      "inverse_functional": true,
+      "group": "kinship"
+    },
+    "FOSTER_PARENT_OF": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person"
+      ],
+      "group": "kinship"
+    },
+    "SPOUSE_OF": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person"
+      ],
+      "symmetric": true,
+      "group": "kinship"
+    },
+    "SIBLING_OF": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person"
+      ],
+      "symmetric": true,
+      "group": "kinship"
+    },
+    "TEACHER_OF": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person"
+      ],
+      "group": "role"
+    },
+    "CHARIOTEER_OF": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person"
+      ],
+      "group": "role"
+    },
+    "MINISTER_OF": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person"
+      ],
+      "group": "role"
+    },
+    "SERVES": {
+      "domain": [
+        "person",
+        "group"
+      ],
+      "range": [
+        "person"
+      ],
+      "group": "role"
+    },
+    "RULES": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "place",
+        "group"
+      ],
+      "group": "role"
+    },
+    "ALLY_OF": {
+      "domain": [
+        "person",
+        "group"
+      ],
+      "range": [
+        "person",
+        "group"
+      ],
+      "symmetric": true,
+      "group": "alliance"
+    },
+    "ENEMY_OF": {
+      "domain": [
+        "person",
+        "group"
+      ],
+      "range": [
+        "person",
+        "group"
+      ],
+      "symmetric": true,
+      "group": "alliance"
+    },
+    "KILLS": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person",
+        "group"
+      ],
+      "group": "combat"
+    },
+    "DEFEATS": {
+      "domain": [
+        "person",
+        "group"
+      ],
+      "range": [
+        "person",
+        "group"
+      ],
+      "group": "combat"
+    },
+    "WIELDS": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "object"
+      ],
+      "group": "combat"
+    },
+    "GIVES": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "object"
+      ],
+      "group": "exchange"
+    },
+    "MEMBER_OF": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "group"
+      ],
+      "group": "affiliation"
+    },
+    "OF_LINEAGE": {
+      "domain": [
+        "person",
+        "group"
+      ],
+      "range": [
+        "lineage"
+      ],
+      "group": "affiliation"
+    },
+    "PARTICIPATES_IN": {
+      "domain": [
+        "person",
+        "group"
+      ],
+      "range": [
+        "event"
+      ],
+      "group": "event"
+    },
+    "OCCURS_AT": {
+      "domain": [
+        "event"
+      ],
+      "range": [
+        "place"
+      ],
+      "group": "event"
+    },
+    "LOCATED_IN": {
+      "domain": [
+        "place"
+      ],
+      "range": [
+        "place"
+      ],
+      "group": "geography"
+    },
+    "LIVES_IN": {
+      "domain": [
+        "person",
+        "group"
+      ],
+      "range": [
+        "place"
+      ],
+      "group": "geography"
+    },
+    "TRAVELS_TO": {
+      "domain": [
+        "person",
+        "group"
+      ],
+      "range": [
+        "place"
+      ],
+      "group": "geography"
+    },
+    "PRECEDES": {
+      "domain": [
+        "event"
+      ],
+      "range": [
+        "event"
+      ],
+      "group": "event"
+    },
+    "INCARNATION_OF": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person"
+      ],
+      "group": "identity"
+    },
+    "SAME_AS": {
+      "domain": [
+        "*"
+      ],
+      "range": [
+        "*"
+      ],
+      "symmetric": true,
+      "group": "identity"
+    },
+    "RELATED_TO": {
+      "domain": [
+        "*"
+      ],
+      "range": [
+        "*"
+      ],
+      "symmetric": true,
+      "group": "lexical",
+      "style": "dashed"
+    },
+    "AUTHORED": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "text"
+      ],
+      "group": "textual"
+    },
+    "COMMENTS_ON": {
+      "domain": [
+        "person",
+        "text"
+      ],
+      "range": [
+        "text",
+        "verse"
+      ],
+      "group": "textual"
+    },
+    "PART_OF_TEXT": {
+      "domain": [
+        "verse"
+      ],
+      "range": [
+        "text"
+      ],
+      "group": "structure"
+    },
+    "SPOKE": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "verse"
+      ],
+      "group": "structure"
+    },
+    "ADDRESSES": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person"
+      ],
+      "group": "discourse",
+      "derived_ok": true
+    },
+    "ADDRESSED_TO": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person"
+      ],
+      "group": "discourse",
+      "layer": "structural",
+      "notes": "speaker → listener, aggregated speech turns (seed-topology)"
+    },
+    "NARRATED_BY": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person"
+      ],
+      "group": "discourse",
+      "layer": "structural",
+      "notes": "character/inner narrator → enclosing frame narrator"
+    },
+    "CO_OCCURS_WITH": {
+      "domain": [
+        "person",
+        "group",
+        "place",
+        "lineage",
+        "object"
+      ],
+      "range": [
+        "person",
+        "group",
+        "place",
+        "lineage",
+        "object"
+      ],
+      "symmetric": true,
+      "group": "lexical",
+      "layer": "structural",
+      "style": "dashed",
+      "notes": "co-present in the same adhyāya/sarga; weight = chapters"
+    },
+    "MENTIONS": {
+      "domain": [
+        "verse"
+      ],
+      "range": [
+        "*"
+      ],
+      "group": "lexical",
+      "derived_ok": true,
+      "style": "dashed"
+    },
+    "TEACHES": {
+      "domain": [
+        "verse",
+        "person"
+      ],
+      "range": [
+        "concept"
+      ],
+      "group": "doctrine"
+    },
+    "DEFINES_CONCEPT": {
+      "domain": [
+        "verse"
+      ],
+      "range": [
+        "concept"
+      ],
+      "group": "doctrine"
+    },
+    "MENTIONS_CONCEPT": {
+      "domain": [
+        "verse"
+      ],
+      "range": [
+        "concept"
+      ],
+      "group": "lexical",
+      "style": "dashed"
+    },
+    "CONTRASTS_WITH": {
+      "domain": [
+        "concept",
+        "verse"
+      ],
+      "range": [
+        "concept",
+        "verse"
+      ],
+      "symmetric": true,
+      "group": "doctrine"
+    },
+    "IN_STORY": {
+      "domain": [
+        "verse",
+        "person"
+      ],
+      "range": [
+        "story"
+      ],
+      "group": "narrative"
+    },
+    "CURSED_BY": {
+      "domain": [
+        "person",
+        "group"
+      ],
+      "range": [
+        "person"
+      ],
+      "layer": 3,
+      "group": "mechanics"
+    },
+    "BOON_GRANTED": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person"
+      ],
+      "layer": 3,
+      "group": "mechanics"
+    },
+    "VOW_TAKEN": {
+      "domain": [
+        "person",
+        "group"
+      ],
+      "range": [
+        "vow"
+      ],
+      "layer": 3,
+      "group": "mechanics"
+    },
+    "DHARMA_CONFLICT": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "conflict"
+      ],
+      "layer": 3,
+      "group": "mechanics"
+    },
+    "UTTERED_BY": {
+      "domain": [
+        "curse"
+      ],
+      "range": [
+        "person"
+      ],
+      "layer": 3,
+      "group": "mechanics"
+    },
+    "CURSE_ON": {
+      "domain": [
+        "curse"
+      ],
+      "range": [
+        "person",
+        "group",
+        "place"
+      ],
+      "layer": 3,
+      "group": "mechanics"
+    },
+    "GRANTED_BY": {
+      "domain": [
+        "boon"
+      ],
+      "range": [
+        "person",
+        "group"
+      ],
+      "layer": 3,
+      "group": "mechanics"
+    },
+    "GRANTED_TO": {
+      "domain": [
+        "boon"
+      ],
+      "range": [
+        "person"
+      ],
+      "layer": 3,
+      "group": "mechanics"
+    },
+    "VOW_OF": {
+      "domain": [
+        "vow"
+      ],
+      "range": [
+        "person",
+        "group"
+      ],
+      "layer": 3,
+      "group": "mechanics"
+    },
+    "CONSTRAINS": {
+      "domain": [
+        "vow",
+        "curse",
+        "boon"
+      ],
+      "range": [
+        "person",
+        "event"
+      ],
+      "layer": 3,
+      "group": "mechanics"
+    },
+    "FACES": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "conflict"
+      ],
+      "layer": 3,
+      "group": "mechanics"
+    },
+    "BETWEEN": {
+      "domain": [
+        "conflict"
+      ],
+      "range": [
+        "concept"
+      ],
+      "layer": 3,
+      "group": "mechanics"
+    },
+    "ADJUDICATED_BY": {
+      "domain": [
+        "conflict"
+      ],
+      "range": [
+        "person"
+      ],
+      "layer": 3,
+      "group": "mechanics"
+    },
+    "TRIGGERED_BY": {
+      "domain": [
+        "curse",
+        "boon",
+        "vow",
+        "conflict",
+        "prophecy"
+      ],
+      "range": [
+        "event"
+      ],
+      "layer": 3,
+      "group": "causal",
+      "causal": true
+    },
+    "EARNED_BY": {
+      "domain": [
+        "boon"
+      ],
+      "range": [
+        "event"
+      ],
+      "layer": 3,
+      "group": "causal",
+      "causal": true
+    },
+    "INVOKED_IN": {
+      "domain": [
+        "boon",
+        "vow"
+      ],
+      "range": [
+        "event"
+      ],
+      "layer": 3,
+      "group": "causal",
+      "causal": true
+    },
+    "FULFILLED_IN": {
+      "domain": [
+        "curse",
+        "boon",
+        "vow",
+        "prophecy"
+      ],
+      "range": [
+        "event"
+      ],
+      "layer": 3,
+      "group": "causal",
+      "causal": true
+    },
+    "RELEASED_BY": {
+      "domain": [
+        "curse"
+      ],
+      "range": [
+        "event",
+        "person"
+      ],
+      "layer": 3,
+      "group": "causal",
+      "causal": true
+    },
+    "KEPT_IN": {
+      "domain": [
+        "vow"
+      ],
+      "range": [
+        "event"
+      ],
+      "layer": 3,
+      "group": "causal",
+      "causal": true
+    },
+    "BROKEN_IN": {
+      "domain": [
+        "vow"
+      ],
+      "range": [
+        "event"
+      ],
+      "layer": 3,
+      "group": "causal",
+      "causal": true
+    },
+    "RESOLVED_BY": {
+      "domain": [
+        "conflict"
+      ],
+      "range": [
+        "event"
+      ],
+      "layer": 3,
+      "group": "causal",
+      "causal": true
+    },
+    "CAUSES": {
+      "domain": [
+        "event",
+        "curse",
+        "boon",
+        "vow",
+        "conflict",
+        "prophecy"
+      ],
+      "range": [
+        "event",
+        "curse",
+        "boon",
+        "vow",
+        "conflict",
+        "prophecy"
+      ],
+      "layer": 3,
+      "group": "causal",
+      "causal": true
+    },
+    "ENABLES": {
+      "domain": [
+        "event",
+        "curse",
+        "boon",
+        "vow",
+        "conflict",
+        "prophecy"
+      ],
+      "range": [
+        "event",
+        "curse",
+        "boon",
+        "vow",
+        "conflict",
+        "prophecy"
+      ],
+      "layer": 3,
+      "group": "causal",
+      "causal": true
+    },
+    "PREVENTS": {
+      "domain": [
+        "event",
+        "curse",
+        "boon",
+        "vow",
+        "conflict",
+        "prophecy"
+      ],
+      "range": [
+        "event",
+        "curse",
+        "boon",
+        "vow",
+        "conflict",
+        "prophecy"
+      ],
+      "layer": 3,
+      "group": "causal",
+      "causal": true
+    },
+    "MOTIVATES": {
+      "domain": [
+        "event",
+        "curse",
+        "boon",
+        "vow",
+        "conflict",
+        "prophecy"
+      ],
+      "range": [
+        "event",
+        "curse",
+        "boon",
+        "vow",
+        "conflict",
+        "prophecy"
+      ],
+      "layer": 3,
+      "group": "causal",
+      "causal": true
+    },
+    "LEGAL_FATHER_OF": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person"
+      ],
+      "inverse_functional": true,
+      "group": "kinship",
+      "notes": "kṣetraja / social father (Pāṇḍu of the Pāṇḍavas) – distinct from FATHER_OF and DIVINE_FATHER_OF"
+    },
+    "FOUNDS": {
+      "domain": [
+        "person",
+        "group"
+      ],
+      "range": [
+        "place",
+        "lineage",
+        "group"
+      ],
+      "group": "affiliation"
+    },
+    "BESTOWS_RULE": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person"
+      ],
+      "group": "role",
+      "notes": "props.realm = place id; e.g. Rāma installs Vibhīṣaṇa"
+    },
+    "MANIFESTS_AS": {
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person",
+        "concept",
+        "object",
+        "place"
+      ],
+      "group": "identity",
+      "notes": "a deity becomes/acts as X (ahaṃ vaiśvānaro bhūtvā)"
+    },
+    "VIBHUTI_OF": {
+      "domain": [
+        "person",
+        "concept",
+        "object",
+        "place",
+        "group"
+      ],
+      "range": [
+        "person"
+      ],
+      "group": "identity",
+      "notes": "'among X I am Y': Y is a vibhūti (glory) of the speaker"
+    },
+    "PROPHESIED_BY": {
+      "domain": [
+        "prophecy"
+      ],
+      "range": [
+        "person",
+        "group"
+      ],
+      "layer": 3,
+      "group": "mechanics"
+    },
+    "PROPHECY_ABOUT": {
+      "domain": [
+        "prophecy"
+      ],
+      "range": [
+        "person",
+        "group",
+        "event",
+        "place"
+      ],
+      "layer": 3,
+      "group": "mechanics"
+    },
+    "MEANS_TO": {
+      "domain": ["concept"],
+      "range": ["concept"],
+      "group": "doctrine",
+      "notes": "a practice or method by which the target is attained (abhyāsa-vairāgya → nirodha; īśvarapraṇidhāna → samādhi)"
+    },
+    "LEADS_TO": {
+      "domain": ["concept"],
+      "range": ["concept"],
+      "group": "doctrine",
+      "notes": "the text states that X gives rise to / results in Y (saṃyama on X → a siddhi; viveka → kaivalya)"
+    },
+    "OBSTACLE_TO": {
+      "domain": ["concept"],
+      "range": ["concept"],
+      "group": "doctrine",
+      "notes": "X hinders or opposes Y (the antarāyas → yoga; attachment → mokṣa)"
+    },
+    "REMOVES": {
+      "domain": ["concept"],
+      "range": ["concept"],
+      "group": "doctrine",
+      "notes": "X destroys, dissolves or overcomes Y (vivekakhyāti → avidyā; knowledge → saṃsāra)"
+    },
+    "ASPECT_OF": {
+      "domain": ["concept"],
+      "range": ["concept"],
+      "group": "doctrine",
+      "notes": "X is named by the text as a limb, kind, division or member of Y (yama → aṣṭāṅga; asmitā → kleśa)"
+    },
+    "IDENTIFIED_WITH": {
+      "domain": ["person", "concept"],
+      "range": ["person", "concept"],
+      "group": "identity",
+      "notes": "the text equates X with Y (the Devī is Mahāmāyā; 'you are pure consciousness')"
+    },
+    "PRAISES": {
+      "domain": ["verse"],
+      "range": ["person", "concept"],
+      "group": "doctrine",
+      "notes": "a hymn (stuti) verse addressed to and praising the target"
+    },
+    "EMERGES_FROM": {
+      "domain": ["person"],
+      "range": ["person", "concept", "group"],
+      "group": "identity",
+      "notes": "X comes forth from Y's body, power or radiance (Kālī from Ambikā's brow; the Devī from the gods' tejas)"
+    },
+    "SHAKTI_OF": {
+      "domain": ["person"],
+      "range": ["person"],
+      "group": "identity",
+      "notes": "X is the śakti (power, consort-form) of Y (Brāhmī of Brahmā, Vaiṣṇavī of Viṣṇu)"
+    }
+  }
+}

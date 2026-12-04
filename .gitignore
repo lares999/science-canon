@@ -1,0 +1,54 @@
+# --- data: raw sources (incl. © BORI electronic text) and staging never enter git ---
+data/
+!data/README.md
+
+# --- extraction workqueues contain staged source text: local only ---
+workqueue/*/
+!workqueue/README.md
+!workqueue/EXTRACTION_SPEC.md
+!workqueue/claims.schema.json
+# gloss workqueues (workqueue/gloss-<slug>/) embed the Sanskrit too; their spec + schema are committed
+!workqueue/GLOSS_SPEC.md
+!workqueue/gloss.schema.json
+
+# --- compiled artefacts are built by CI ---
+web/public/packs/
+web/public/data/
+web/public/llms.txt
+build/
+
+# --- raw generated artwork (~34 MB PNG) is the SOURCE for pipeline/scripts/process_assets.py; only the
+#     optimised WebP in web/public/assets/ (+ favicon.png, apple-touch-icon.png) is tracked and shipped ---
+web/public/images/
+
+# --- python / tooling ---
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# --- node ---
+node_modules/
+.next/
+
+# --- secrets ---
+.env
+.env.*
+!.env.example
+
+# --- web build output ---
+web/dist/
+
+# --- OS / editor clutter ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.log
+
+.vercel

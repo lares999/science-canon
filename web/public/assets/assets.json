@@ -1,0 +1,445 @@
+{
+ "../favicon.png": {
+  "bytes": 8964,
+  "h": 64,
+  "ok": true,
+  "q": null,
+  "w": 64
+ },
+ "about/art-dhyana-meadow-600.webp": {
+  "bytes": 35148,
+  "h": 600,
+  "ok": true,
+  "q": 84,
+  "w": 278
+ },
+ "about/art-dhyana-meadow.webp": {
+  "bytes": 78268,
+  "h": 1200,
+  "ok": true,
+  "q": 84,
+  "w": 555
+ },
+ "about/art-dhyana-neon-600.webp": {
+  "bytes": 36512,
+  "h": 600,
+  "ok": true,
+  "q": 84,
+  "w": 336
+ },
+ "about/art-dhyana-neon.webp": {
+  "bytes": 106704,
+  "h": 1200,
+  "ok": true,
+  "q": 84,
+  "w": 673
+ },
+ "about/art-shiva-nandi-600.webp": {
+  "bytes": 63264,
+  "h": 600,
+  "ok": true,
+  "q": 84,
+  "w": 400
+ },
+ "about/art-shiva-nandi.webp": {
+  "bytes": 172494,
+  "h": 1104,
+  "ok": true,
+  "q": 80,
+  "w": 736
+ },
+ "about/portrait-main-600.webp": {
+  "bytes": 40318,
+  "h": 592,
+  "ok": true,
+  "q": 84,
+  "w": 600
+ },
+ "about/portrait-main.webp": {
+  "bytes": 56328,
+  "h": 780,
+  "ok": true,
+  "q": 84,
+  "w": 790
+ },
+ "arch-torana-frame-800.webp": {
+  "bytes": 42318,
+  "h": 450,
+  "ok": true,
+  "q": 84,
+  "w": 800
+ },
+ "arch-torana-frame.webp": {
+  "bytes": 154574,
+  "h": 900,
+  "ok": true,
+  "q": 84,
+  "w": 1600
+ },
+ "banner-comparator-800.webp": {
+  "bytes": 66840,
+  "h": 400,
+  "ok": true,
+  "q": 76,
+  "w": 800
+ },
+ "banner-comparator.webp": {
+  "bytes": 216208,
+  "h": 800,
+  "ok": true,
+  "q": 68,
+  "w": 1600
+ },
+ "banner-karma-chains-800.webp": {
+  "bytes": 54196,
+  "h": 400,
+  "ok": true,
+  "q": 84,
+  "w": 800
+ },
+ "banner-karma-chains.webp": {
+  "bytes": 196232,
+  "h": 800,
+  "ok": true,
+  "q": 84,
+  "w": 1600
+ },
+ "banner-renaissance-800.webp": {
+  "bytes": 62002,
+  "h": 400,
+  "ok": true,
+  "q": 84,
+  "w": 800
+ },
+ "banner-renaissance.webp": {
+  "bytes": 199764,
+  "h": 800,
+  "ok": true,
+  "q": 80,
+  "w": 1600
+ },
+ "figures/abhinavagupta.webp": {
+  "alpha_q": 100,
+  "bytes": 39698,
+  "h": 320,
+  "ok": true,
+  "q": 84,
+  "w": 320
+ },
+ "figures/bhishma.webp": {
+  "alpha_q": 70,
+  "bytes": 40652,
+  "h": 320,
+  "ok": true,
+  "q": 84,
+  "w": 320
+ },
+ "figures/draupadi.webp": {
+  "alpha_q": 100,
+  "bytes": 40184,
+  "h": 320,
+  "ok": true,
+  "q": 84,
+  "w": 320
+ },
+ "figures/hanuman.webp": {
+  "alpha_q": 60,
+  "bytes": 37466,
+  "h": 320,
+  "ok": true,
+  "q": 80,
+  "w": 320
+ },
+ "figures/krishna.webp": {
+  "alpha_q": 70,
+  "bytes": 40892,
+  "h": 320,
+  "ok": true,
+  "q": 84,
+  "w": 320
+ },
+ "figures/rama.webp": {
+  "alpha_q": 100,
+  "bytes": 38790,
+  "h": 320,
+  "ok": true,
+  "q": 84,
+  "w": 320
+ },
+ "figures/valmiki.webp": {
+  "alpha_q": 100,
+  "bytes": 37798,
+  "h": 320,
+  "ok": true,
+  "q": 84,
+  "w": 320
+ },
+ "figures/vyasa.webp": {
+  "alpha_q": 100,
+  "bytes": 40748,
+  "h": 320,
+  "ok": true,
+  "q": 84,
+  "w": 320
+ },
+ "hero-visvarupa-800.webp": {
+  "bytes": 57462,
+  "h": 343,
+  "ok": true,
+  "q": 84,
+  "w": 800
+ },
+ "hero-visvarupa.webp": {
+  "bytes": 194820,
+  "h": 686,
+  "ok": true,
+  "q": 80,
+  "w": 1600
+ },
+ "icons/boon.webp": {
+  "alpha_q": 100,
+  "bytes": 15232,
+  "h": 256,
+  "ok": true,
+  "q": 84,
+  "w": 256
+ },
+ "icons/bridge.webp": {
+  "alpha_q": 70,
+  "bytes": 11820,
+  "h": 256,
+  "ok": true,
+  "q": 84,
+  "w": 256
+ },
+ "icons/concept.webp": {
+  "alpha_q": 70,
+  "bytes": 14844,
+  "h": 256,
+  "ok": true,
+  "q": 84,
+  "w": 256
+ },
+ "icons/conflict.webp": {
+  "alpha_q": 100,
+  "bytes": 13326,
+  "h": 256,
+  "ok": true,
+  "q": 84,
+  "w": 256
+ },
+ "icons/curse.webp": {
+  "alpha_q": 60,
+  "bytes": 15070,
+  "h": 256,
+  "ok": true,
+  "q": 80,
+  "w": 256
+ },
+ "icons/event.webp": {
+  "alpha_q": 70,
+  "bytes": 12868,
+  "h": 256,
+  "ok": true,
+  "q": 84,
+  "w": 256
+ },
+ "icons/object.webp": {
+  "alpha_q": 100,
+  "bytes": 11150,
+  "h": 256,
+  "ok": true,
+  "q": 84,
+  "w": 256
+ },
+ "icons/person.webp": {
+  "alpha_q": 70,
+  "bytes": 13436,
+  "h": 256,
+  "ok": true,
+  "q": 84,
+  "w": 256
+ },
+ "icons/place.webp": {
+  "alpha_q": 70,
+  "bytes": 11966,
+  "h": 256,
+  "ok": true,
+  "q": 84,
+  "w": 256
+ },
+ "icons/prophecy.webp": {
+  "alpha_q": 70,
+  "bytes": 11712,
+  "h": 256,
+  "ok": true,
+  "q": 84,
+  "w": 256
+ },
+ "icons/text.webp": {
+  "alpha_q": 70,
+  "bytes": 12910,
+  "h": 256,
+  "ok": true,
+  "q": 84,
+  "w": 256
+ },
+ "icons/vow.webp": {
+  "alpha_q": 100,
+  "bytes": 11448,
+  "h": 256,
+  "ok": true,
+  "q": 84,
+  "w": 256
+ },
+ "plate-ashtavakra-480.webp": {
+  "bytes": 19836,
+  "h": 360,
+  "ok": true,
+  "q": 84,
+  "w": 480
+ },
+ "plate-ashtavakra.webp": {
+  "bytes": 79194,
+  "h": 675,
+  "ok": true,
+  "q": 84,
+  "w": 900
+ },
+ "plate-devi-mahatmya-480.webp": {
+  "bytes": 39578,
+  "h": 360,
+  "ok": true,
+  "q": 68,
+  "w": 480
+ },
+ "plate-devi-mahatmya.webp": {
+  "bytes": 122358,
+  "h": 645,
+  "ok": true,
+  "q": 56,
+  "w": 860
+ },
+ "plate-gita-480.webp": {
+  "bytes": 38628,
+  "h": 320,
+  "ok": true,
+  "q": 84,
+  "w": 480
+ },
+ "plate-gita.webp": {
+  "bytes": 120842,
+  "h": 600,
+  "ok": true,
+  "q": 80,
+  "w": 900
+ },
+ "plate-mahabharata-480.webp": {
+  "bytes": 37292,
+  "h": 320,
+  "ok": true,
+  "q": 80,
+  "w": 480
+ },
+ "plate-mahabharata.webp": {
+  "bytes": 119404,
+  "h": 600,
+  "ok": true,
+  "q": 76,
+  "w": 900
+ },
+ "plate-ramayana-480.webp": {
+  "bytes": 37168,
+  "h": 270,
+  "ok": true,
+  "q": 84,
+  "w": 480
+ },
+ "plate-ramayana.webp": {
+  "bytes": 112480,
+  "h": 507,
+  "ok": true,
+  "q": 80,
+  "w": 900
+ },
+ "plate-trika-480.webp": {
+  "bytes": 39464,
+  "h": 320,
+  "ok": true,
+  "q": 84,
+  "w": 480
+ },
+ "plate-trika.webp": {
+  "bytes": 113016,
+  "h": 600,
+  "ok": true,
+  "q": 80,
+  "w": 900
+ },
+ "plate-upanishads-480.webp": {
+  "bytes": 39512,
+  "h": 320,
+  "ok": true,
+  "q": 76,
+  "w": 480
+ },
+ "plate-upanishads.webp": {
+  "bytes": 120750,
+  "h": 600,
+  "ok": true,
+  "q": 60,
+  "w": 900
+ },
+ "plate-vedas-480.webp": {
+  "bytes": 36952,
+  "h": 320,
+  "ok": true,
+  "q": 80,
+  "w": 480
+ },
+ "plate-vedas.webp": {
+  "bytes": 110214,
+  "h": 600,
+  "ok": true,
+  "q": 76,
+  "w": 900
+ },
+ "plate-yoga-sutras-480.webp": {
+  "bytes": 40404,
+  "h": 360,
+  "ok": true,
+  "q": 64,
+  "w": 480
+ },
+ "plate-yoga-sutras.webp": {
+  "bytes": 122374,
+  "h": 675,
+  "ok": true,
+  "q": 52,
+  "w": 900
+ },
+ "visvarupa-emblem-160.webp": {
+  "alpha_q": 100,
+  "bytes": 13288,
+  "h": 160,
+  "ok": true,
+  "q": 84,
+  "w": 160
+ },
+ "visvarupa-emblem.webp": {
+  "alpha_q": 100,
+  "bytes": 57592,
+  "h": 512,
+  "ok": true,
+  "q": 84,
+  "w": 512
+ },
+ "visvarupa-mark.webp": {
+  "alpha_q": 100,
+  "bytes": 6694,
+  "h": 96,
+  "ok": true,
+  "q": 84,
+  "w": 96
+ }
+}

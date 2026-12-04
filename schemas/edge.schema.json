@@ -1,0 +1,180 @@
+{
+  "$defs": {
+    "Prov": {
+      "additionalProperties": false,
+      "properties": {
+        "by": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "By"
+        },
+        "cite": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cite"
+        },
+        "locus": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Locus"
+        },
+        "quote": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Quote"
+        },
+        "run": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Run"
+        },
+        "src": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Src"
+        },
+        "to": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "To"
+        }
+      },
+      "title": "Prov",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "basis": {
+      "enum": [
+        "text",
+        "commentary",
+        "editorial",
+        "derived",
+        "adapter"
+      ],
+      "title": "Basis",
+      "type": "string"
+    },
+    "conf": {
+      "anyOf": [
+        {
+          "maximum": 1,
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Conf"
+    },
+    "p": {
+      "title": "P",
+      "type": "string"
+    },
+    "props": {
+      "additionalProperties": true,
+      "default": {},
+      "title": "Props",
+      "type": "object"
+    },
+    "prov": {
+      "items": {
+        "$ref": "#/$defs/Prov"
+      },
+      "minItems": 1,
+      "title": "Prov",
+      "type": "array"
+    },
+    "s": {
+      "title": "S",
+      "type": "string"
+    },
+    "status": {
+      "default": "auto",
+      "enum": [
+        "auto",
+        "review",
+        "approved"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "t": {
+      "title": "T",
+      "type": "string"
+    },
+    "why": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Why"
+    }
+  },
+  "required": [
+    "s",
+    "p",
+    "t",
+    "basis",
+    "prov"
+  ],
+  "title": "Edge",
+  "type": "object"
+}

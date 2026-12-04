@@ -1,0 +1,101 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "dev": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Dev"
+    },
+    "en": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "En"
+    },
+    "gloss": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Gloss"
+    },
+    "locus": {
+      "title": "Locus",
+      "type": "string"
+    },
+    "meter": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Meter"
+    },
+    "props": {
+      "additionalProperties": true,
+      "default": {},
+      "title": "Props",
+      "type": "object"
+    },
+    "quality": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "default": {},
+      "title": "Quality",
+      "type": "object"
+    },
+    "sa": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Sa"
+    },
+    "speaker": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Speaker"
+    }
+  },
+  "required": [
+    "locus"
+  ],
+  "title": "Passage",
+  "type": "object"
+}

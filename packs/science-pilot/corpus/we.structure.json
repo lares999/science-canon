@@ -1,0 +1,27 @@
+{
+  "books": {},
+  "corpus": "we",
+  "levels": [
+    "text",
+    "section",
+    "claim"
+  ],
+  "sections": [],
+  "units": [
+    {
+      "path": "euclid.1",
+      "verses": [
+        "47"
+      ],
+      "name": null
+    },
+    {
+      "path": "herschel.1",
+      "verses": [
+        "2",
+        "144"
+      ],
+      "name": null
+    }
+  ]
+}

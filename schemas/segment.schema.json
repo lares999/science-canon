@@ -1,0 +1,82 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "addressee": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Addressee"
+    },
+    "corpus": {
+      "title": "Corpus",
+      "type": "string"
+    },
+    "depth": {
+      "default": 0,
+      "title": "Depth",
+      "type": "integer"
+    },
+    "from": {
+      "title": "From",
+      "type": "string"
+    },
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "parent": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Parent"
+    },
+    "speaker": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Speaker"
+    },
+    "speaker_raw": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Speaker Raw"
+    },
+    "to": {
+      "title": "To",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "corpus",
+    "from",
+    "to"
+  ],
+  "title": "Segment",
+  "type": "object"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "visvarupa-api",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Viśvarūpa serverless functions (api/): the stateless MCP server, Open Graph cards and crawler meta tags. The web app lives in web/ (pnpm), the pipeline in pipeline/ (uv).",
+  "scripts": {
+    "test": "node --test \"api/_tests/*.test.js\""
+  },
+  "dependencies": {
+    "@resvg/resvg-wasm": "2.6.2",
+    "harfbuzzjs": "1.6.4"
+  }
+}

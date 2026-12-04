@@ -1,0 +1,140 @@
+/* ── #/about · the maker's colophon ─────────────────────────────────────────────────────────────────────────── */
+.page.about { max-width: 1380px; }
+
+/* bookplate frame: antique-gold hairline, corner ticks, the photograph inside */
+.ab-frame {
+  position: relative; display: block; margin: 0; padding: 10px; width: 100%;
+  border: 1px solid var(--gilt-line); background: var(--surface); text-align: left;
+}
+button.ab-frame { cursor: zoom-in; font: inherit; color: inherit; }
+button.ab-frame:focus-visible { outline: 2px solid var(--gilt); outline-offset: 3px; }
+.ab-tick { position: absolute; width: 14px; height: 14px; border-color: var(--gilt); border-style: solid; border-width: 0; z-index: 2; pointer-events: none; }
+.ab-tick.tl { top: -1px; left: -1px; border-top-width: 2px; border-left-width: 2px; }
+.ab-tick.tr { top: -1px; right: -1px; border-top-width: 2px; border-right-width: 2px; }
+.ab-tick.bl { bottom: -1px; left: -1px; border-bottom-width: 2px; border-left-width: 2px; }
+.ab-tick.br { bottom: -1px; right: -1px; border-bottom-width: 2px; border-right-width: 2px; }
+.ab-photo { position: relative; display: block; overflow: hidden; height: 100%; background: var(--bg-2); }
+.ab-photo img { display: block; width: 100%; height: 100%; object-fit: cover; transition: filter 400ms ease, transform 600ms ease; }
+.ab-photo::after { content: ""; position: absolute; inset: 0; pointer-events: none; transition: opacity 400ms ease; opacity: 0; }
+/* ink (dark) theme: a quiet archival finish so daylight photographs sit inside the obsidian page; full colour on hover */
+:root:not([data-theme="light"]) .ab-photo img { filter: contrast(1.03) saturate(0.9) sepia(0.06); }
+:root:not([data-theme="light"]) .ab-photo::after { opacity: 1; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.35), inset 0 0 48px rgba(0, 0, 0, 0.32); }
+.ab-frame:hover .ab-photo img, .ab-frame:focus-visible .ab-photo img { filter: none; }
+.ab-frame:hover .ab-photo::after, .ab-frame:focus-visible .ab-photo::after { opacity: 0; }
+.ab-open:hover .ab-photo img { transform: scale(1.015); }
+
+/* 1 · the maker */
+.ab-hero {
+  display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(300px, 0.85fr); gap: clamp(32px, 5vw, 96px);
+  align-items: center; padding: clamp(16px, 3vw, 48px) 0 clamp(28px, 4vw, 56px);
+}
+.ab-hero-txt { display: grid; gap: 16px; min-width: 0; }
+.ab-name { margin: 2px 0 0; font: 500 clamp(44px, 6.2vw, 88px)/0.98 var(--f-display); letter-spacing: -0.01em; color: var(--text); }
+.ab-role { margin: 0; font: 500 12px/1.4 var(--f-sans); letter-spacing: 0.18em; text-transform: uppercase; color: var(--gilt); }
+.ab-bio { margin: 6px 0 0; max-width: 60ch; font: 400 clamp(17px, 1.35vw, 20px)/1.7 var(--f-serif); color: var(--text-2); text-wrap: pretty; }
+.ab-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 10px; }
+.ab-primary { height: 44px; padding: 0 22px; border-width: 1px; font-size: 14px; font-weight: 600; }
+.ab-pill { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line-2);
+  font: 500 13px/1 var(--f-sans); color: var(--text-2); transition: color .15s, border-color .15s; }
+.ab-pill:hover { color: var(--text); border-color: var(--gilt-line); }
+.ab-portrait { aspect-ratio: 4 / 5; justify-self: end; max-width: 520px; }
+
+.ab-rule { display: block; height: 12px; margin: clamp(20px, 3vw, 40px) auto; }
+
+/* 2 · a note of gratitude: a dedication leaf beside three paintings of meditation, hung like a gallery wall */
+.ab-grat {
+  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: clamp(28px, 5vw, 80px); align-items: center;
+  max-width: 1180px; margin-inline: auto; padding: clamp(8px, 2vw, 24px) 0 clamp(48px, 6vw, 88px);
+}
+.ab-grat-txt { display: grid; gap: 18px; min-width: 0; padding-left: clamp(18px, 2.4vw, 32px); border-left: 1px solid var(--gilt-line); }
+.ab-grat-lead { margin: 0; font: italic 500 clamp(27px, 2.7vw, 40px)/1.14 var(--f-display); color: var(--text); text-wrap: balance; }
+.ab-note { display: grid; gap: 14px; }
+.ab-note p { margin: 0; max-width: 56ch; font: 400 clamp(16.5px, 1.25vw, 19px)/1.72 var(--f-serif); color: var(--text-2); text-wrap: pretty; }
+.ab-mantra {
+  margin: 6px 0 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px;
+  font: italic 500 clamp(19px, 1.6vw, 23px)/1.3 var(--f-display); color: var(--gilt);
+}
+.ab-mantra a { color: var(--gilt); border-bottom: 1px solid var(--gilt-line); transition: color .15s, border-color .15s; }
+.ab-mantra a:hover { color: var(--gilt-2); border-bottom-color: var(--gilt); }
+.ab-mantra-dot { font-style: normal; color: var(--text-4); }
+.ab-mantra-sub { margin: -12px 0 0; font: italic 400 16px/1.4 var(--f-serif); color: var(--text-3); }
+.ab-sign { margin: 0; font: 500 11.5px/1.4 var(--f-sans); letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-3); }
+.ab-sign::before { content: "— "; color: var(--gilt); }
+.ab-art { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 1.3vw, 18px); align-items: start; min-width: 0; }
+.ab-art-cell { aspect-ratio: 9 / 16; padding: 7px; }
+.ab-art-cell.a1 { margin-top: clamp(28px, 4.5vw, 64px); } /* the plates step down and back: hung, not gridded */
+.ab-art-cell.a2 { margin-top: clamp(12px, 2vw, 28px); }
+
+/* section heads */
+.ab-sec-hd { display: grid; gap: 8px; margin-bottom: 22px; }
+.ab-sec-hd h2, .ab-sec-hd h3 { margin: 0; }
+.ab-sec-sub { margin: 0; max-width: 62ch; color: var(--text-3); font-size: 15px; line-height: 1.55; }
+
+/* 3 · the journey to Viśvarūpa */
+.ab-lineage { padding: clamp(36px, 5vw, 64px) 0 clamp(28px, 4vw, 48px); border-top: 1px solid var(--line); }
+.ab-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; counter-reset: none; }
+.ab-card {
+  position: relative; display: grid; grid-template-rows: auto auto 1fr auto; gap: 8px; min-width: 0;
+  padding: 18px 20px 16px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--surface);
+  transition: border-color .2s, transform .2s;
+}
+.ab-card:hover { border-color: var(--gilt-line); transform: translateY(-2px); }
+.ab-card.current { border-color: var(--gilt); background: color-mix(in srgb, var(--gilt) 7%, var(--surface)); }
+.ab-card-n { font: 500 13px/1 var(--f-mono, ui-monospace); color: var(--gilt); letter-spacing: .08em; }
+.ab-card-name { margin: 0; font: 500 26px/1.1 var(--f-display); color: var(--text); }
+.ab-card-blurb { margin: 0; font-size: 14px; line-height: 1.5; color: var(--text-3); }
+.ab-card-link { justify-self: start; max-width: 100%; overflow-wrap: anywhere; font: 500 13px/1.4 var(--f-sans); color: var(--gilt);
+  border-bottom: 1px solid transparent; }
+a.ab-card-link:hover { border-bottom-color: var(--gilt); }
+.ab-card-link.muted { color: var(--text-4); }
+
+/* 4 · colophon ledger */
+.ab-colophon { padding: clamp(32px, 4vw, 56px) 0 8px; border-top: 1px solid var(--line); }
+.ab-ledger { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; }
+.ab-ledger > div { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.ab-ledger dt { font: 500 10.5px/1.6 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--text-3); }
+.ab-ledger dd { margin: 0; font-size: 14px; line-height: 1.55; color: var(--text-2); }
+.ab-ledger .ab-lic dd { color: var(--text); }
+
+/* lightbox */
+.ab-lb {
+  position: fixed; inset: 0; z-index: 90; display: grid; place-items: center; padding: 56px 72px 40px;
+  background: rgba(6, 5, 4, 0.92); backdrop-filter: blur(4px); animation: ab-fade 180ms ease;
+}
+.ab-lb-fig { margin: 0; display: grid; gap: 10px; justify-items: center; max-width: 100%; max-height: 100%; }
+.ab-lb-fig img { max-width: min(92vw, 1100px); max-height: calc(100dvh - 150px); width: auto; height: auto; object-fit: contain;
+  border: 1px solid rgba(201, 164, 92, 0.45); background: #0b0a08; }
+.ab-lb-fig figcaption { display: flex; gap: 16px; justify-content: space-between; width: 100%; max-width: 900px;
+  font: 400 13px/1.45 var(--f-sans); color: rgba(232, 221, 196, 0.78); }
+.ab-lb-fig figcaption .mono { flex: 0 0 auto; white-space: nowrap; }
+.ab-lb-btn {
+  position: fixed; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%;
+  border: 1px solid rgba(201, 164, 92, 0.55); background: rgba(21, 19, 15, 0.8); color: #e8ddc4; font-size: 18px; cursor: pointer;
+}
+.ab-lb-btn:hover, .ab-lb-btn:focus-visible { border-color: #c9a45c; color: #c9a45c; outline: none; }
+.ab-lb-btn.prev { left: 16px; top: 50%; transform: translateY(-50%); }
+.ab-lb-btn.next { right: 16px; top: 50%; transform: translateY(-50%); }
+.ab-lb-btn.close { right: 16px; top: 16px; }
+@keyframes ab-fade { from { opacity: 0; } to { opacity: 1; } }
+
+@media (max-width: 1100px) {
+  .ab-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ab-ledger { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 900px) {
+  .ab-hero, .ab-grat { grid-template-columns: minmax(0, 1fr); }
+  .ab-art { max-width: 600px; }
+  .ab-portrait { justify-self: center; max-width: 440px; }
+}
+@media (max-width: 700px) {
+  .ab-cards { grid-template-columns: minmax(0, 1fr); }
+  .ab-ledger > div { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .ab-lb { padding: 56px 12px 72px; }
+  .ab-lb-btn.prev, .ab-lb-btn.next { top: auto; bottom: 16px; transform: none; }
+  .ab-lb-btn.prev { left: calc(50% - 56px); }
+  .ab-lb-btn.next { right: calc(50% - 56px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ab-photo img, .ab-card { transition: none; }
+  .ab-open:hover .ab-photo img, .ab-card:hover { transform: none; }
+}

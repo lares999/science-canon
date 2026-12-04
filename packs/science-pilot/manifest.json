@@ -1,0 +1,110 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Indian claims, from Thibaut's Śulbasūtra translation (1875) and Burgess's Sūrya-Siddhānta (1860)",
+      "id": "in",
+      "levels": ["text", "section", "claim"],
+      "passages": "corpus/in",
+      "sources": ["src:thibaut-1875", "src:burgess-1860"],
+      "structure": "corpus/in.structure.json",
+      "title": "Indian claims"
+    },
+    {
+      "edition": "Western claims, from Todhunter's Euclid (1872) and Herschel's Outlines of Astronomy (1893)",
+      "id": "we",
+      "levels": ["text", "section", "claim"],
+      "passages": "corpus/we",
+      "sources": ["src:todhunter-1872", "src:herschel-1893"],
+      "structure": "corpus/we.structure.json",
+      "title": "Western claims"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 claims: 6 passages, each a verbatim sentence from a public-domain edition (3 Indian, 3 Western)",
+      "L2 bridges: 2 typed equivalences, pack-local, awaiting promotion to bridges/textual/",
+      "No gloss layer: the claims are already in English"
+    ],
+    "pending": "CONTRADICTS, PRECURSOR and ANALOGY are defined in ontology.json and SPEC.md but not yet populated; TODO_REPAIR.json names the sources each one needs."
+  },
+  "id": "sci",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "All four editions are public domain worldwide (authors died 1914, 1870, 1884, 1871)"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "science-pilot",
+  "sources": [
+    {
+      "id": "src:thibaut-1875",
+      "author": "George Thibaut",
+      "lang": "en",
+      "licence": "Public domain (author died 1914)",
+      "notes": "On the Śulvasūtras, Journal of the Asiatic Society of Bengal, 1875. Baudhāyana 1.48 and 1.61.",
+      "redistribute": true,
+      "retrieved": "2026-12-04",
+      "role": "primary-text",
+      "sha256": "472ef13d1603f4907f5747d21cc29bb1cb008b587e00e2fd259228838ab1cba5",
+      "title": "On the Śulvasūtras (Thibaut, 1875)",
+      "url": "https://archive.org/details/biostor-281230"
+    },
+    {
+      "id": "src:burgess-1860",
+      "author": "Ebenezer Burgess",
+      "lang": "en",
+      "licence": "Public domain (author died 1870)",
+      "notes": "Translation of the Sûrya-Siddhânta, a text-book of Hindu astronomy, 1860. Chapter 1.12.",
+      "redistribute": true,
+      "retrieved": "2026-12-04",
+      "role": "primary-text",
+      "sha256": "d0f7f27bb43b35a877afc9825193b0749edec7bb33f0caad8d42f0add6099571",
+      "title": "Translation of the Sūrya-Siddhānta (Burgess, 1860)",
+      "url": "https://archive.org/details/bub_gb_AhXKVWQ_1ZsC"
+    },
+    {
+      "id": "src:todhunter-1872",
+      "author": "Isaac Todhunter",
+      "lang": "en",
+      "licence": "Public domain (author died 1884)",
+      "notes": "The Elements of Euclid for the Use of Schools and Colleges, 1872. Book I, proposition 47.",
+      "redistribute": true,
+      "retrieved": "2026-12-04",
+      "role": "primary-text",
+      "sha256": "5d548565a03b7fdbf548f1a0ac73c4faf4a7c239c020f632af88b96feaaf5dd0",
+      "title": "The Elements of Euclid (Todhunter, 1872)",
+      "url": "https://en.wikisource.org/wiki/The_Elements_of_Euclid_for_the_Use_of_Schools_and_Colleges/Book_I"
+    },
+    {
+      "id": "src:herschel-1893",
+      "author": "John F. W. Herschel",
+      "lang": "en",
+      "licence": "Public domain (author died 1871)",
+      "notes": "Outlines of Astronomy, new edition 1893 (first edition 1849). Introduction §2 and article 144.",
+      "redistribute": true,
+      "retrieved": "2026-12-04",
+      "role": "primary-text",
+      "sha256": "ad273cd4da93d41b0ca4f74dd55bf0057b937a6e272c03236db4def3df2b929e",
+      "title": "Outlines of Astronomy (Herschel, 1893)",
+      "url": "https://archive.org/details/outlinesofastron00hersuoft"
+    }
+  ],
+  "thesis": "Mathematical and astronomical claims recur across civilisations. A claim can be equivalent to another, anticipate it, merely resemble it, or contradict it — and a canon that records only the equivalences is not a canon but a brochure. This pack stores the claims and the typed relation between them, each side quoted from a public-domain edition.",
+  "title": {
+    "en": "Science Pilot — Claims and Cross-Civilisational Relations",
+    "iast": "vijnana-pilot",
+    "sa": "विज्ञान"
+  },
+  "tradition": "natural-philosophy",
+  "ui": {
+    "accent": "#1F4E5F",
+    "accent_light": "#163A47",
+    "default_view": "focus",
+    "featured": [],
+    "order": 20,
+    "plate": "plate-science-pilot",
+    "short": "Science Pilot"
+  },
+  "version": "0.1.0"
+}

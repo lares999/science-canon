@@ -1,0 +1,45 @@
+{
+  "count": 8,
+  "items": [
+    {
+      "id": "sci:bridges-target",
+      "kind": "scope",
+      "note": "The pilot plan is 12 pairs; 2 are admitted. The gap is adjudication, not code: each pair needs a public-domain edition on both sides and a formalism that makes the identity checkable (SPEC §5)."
+    },
+    {
+      "id": "sci:contradicts",
+      "kind": "relation-gap",
+      "note": "No CONTRADICTS relation yet, though SPEC §2 makes one mandatory per batch. Best candidate: Sūrya-Siddhānta geocentrism (Burgess 1860, already fetched) against Herschel's rotating earth (already fetched) — both sides quotable today, needs an editorial decision on whether geocentrism is the tradition's claim or its astronomy's."
+    },
+    {
+      "id": "sci:precursor-atomism",
+      "kind": "relation-gap",
+      "note": "PRECURSOR_OF: Kaṇāda's atomism against Dalton (1808, public domain). Needs a public-domain English Vaiśeṣika Sūtra; Nandalal Sinha's 1919 translation is the usual one but its copyright status must be checked before it can be quoted."
+    },
+    {
+      "id": "sci:analogy-indra",
+      "kind": "relation-gap",
+      "note": "ANALOGOUS_TO: Indra's net against Leibniz's monads (Latta 1898, public domain). Needs a public-domain Avataṃsaka translation; the standard Cleary (1983) is copyrighted."
+    },
+    {
+      "id": "sci:aryabhatiya",
+      "kind": "licence-block",
+      "note": "Clark's Āryabhaṭīya (1930) would supply π ≈ 3.1416 and the rotating-earth simile with the boat. Public domain in India and the US, not in the EU until 2031 (author died 1960). Use only after that, or with a licensed edition."
+    },
+    {
+      "id": "sci:pi",
+      "kind": "pair-missing",
+      "note": "π: Āryabhaṭa's 62832/20000 against Archimedes' 22/7 bounds. The Archimedes text fetched (Heath 1897) turned out to be the introduction only; fetch the 'Measurement of a Circle' section to complete the pair."
+    },
+    {
+      "id": "sci:zero",
+      "kind": "pair-missing",
+      "note": "Zero and negative numbers: Brahmagupta's rules (Colebrooke 1817, public domain) have no Western counterpart before the 17th century; the honest relation may be PRECURSOR_OF Indian algebra → European algebra, not EQUIVALENT_TO."
+    },
+    {
+      "id": "sci:bridge-loader",
+      "kind": "pipeline",
+      "note": "bridges.jsonl is pack-local: pipeline/visvarupa/bridges.py loads only named curated files. Promotion needs a loader entry plus build-bridges and validate bridges."
+    }
+  ]
+}

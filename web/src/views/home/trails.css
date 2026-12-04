@@ -1,0 +1,31 @@
+/* ── Home · first-visit trails (between the Hero and the Sacred Texts) ─────────────────────────────────────── */
+.tr { margin: 8px 0 44px; }
+.tr-hd { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 14px; }
+.tr-sub { font: italic 400 15px/1.4 var(--f-serif); color: var(--text-3); }
+.tr-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.tr-card {
+  position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 14px; height: 100%;
+  padding: 16px 16px 16px 18px; border: 1px solid var(--line-2); border-radius: var(--r); background: var(--surface);
+  box-shadow: inset 0 0 0 4px var(--surface), inset 0 0 0 5px var(--line); transition: border-color .18s, background .18s;
+}
+.tr-card::before { content: ""; position: absolute; left: 18px; right: 18px; top: -1px; height: 1px; background: var(--gilt-line); transform: scaleX(.18);
+  transform-origin: left; transition: transform .35s ease; }
+.tr-card:hover, .tr-card:focus-visible { border-color: var(--gilt-line); background: color-mix(in srgb, var(--gilt-soft) 60%, var(--surface)); }
+.tr-card:hover::before, .tr-card:focus-visible::before { transform: scaleX(1); }
+.tr-card:focus-visible { outline: 1px solid var(--gilt); outline-offset: 2px; }
+.tr-n { font-size: 26px; line-height: 1; color: var(--gilt); min-width: 28px; text-align: center; }
+.tr-body { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.tr-kicker { display: flex; align-items: center; gap: 6px; font: 500 11.5px/1.35 var(--f-sans); letter-spacing: .02em; color: var(--text-3); }  /* loci keep their case */
+.tr-g { color: var(--gilt); font-size: 12px; letter-spacing: 0; }
+.tr-title { font: 500 19px/1.18 var(--f-display); color: var(--text); text-wrap: balance; }
+.tr-go { color: var(--text-3); font-size: 15px; transition: transform .18s, color .18s; }
+.tr-card:hover .tr-go { color: var(--gilt); transform: translateX(3px); }
+@media (max-width: 1023.98px) { .tr-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 639.98px) { .tr-list { grid-template-columns: 1fr; gap: 8px; } }
+@media (max-width: 560px) {
+  .tr { margin: 0 0 32px; }
+  .tr-card { padding: 12px 14px; gap: 12px; }
+  .tr-title { font-size: 17.5px; }
+  .tr-n { font-size: 22px; min-width: 24px; }
+}
+@media (prefers-reduced-motion: reduce) { .tr-card, .tr-card::before, .tr-go { transition: none; } }

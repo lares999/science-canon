@@ -1,0 +1,178 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Viśvarūpa extraction output (itihasa-v1 | text-v1)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "batch",
+    "prompt_version",
+    "claims"
+  ],
+  "properties": {
+    "batch": {
+      "type": "string"
+    },
+    "prompt_version": {
+      "enum": [
+        "itihasa-v1",
+        "text-v1"
+      ]
+    },
+    "extractor": {
+      "type": "string"
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "s",
+          "p",
+          "t",
+          "locus",
+          "quote",
+          "conf"
+        ],
+        "properties": {
+          "s": {
+            "type": "string",
+            "description": "@handle | new:<kind>/<slug> | locus"
+          },
+          "p": {
+            "type": "string",
+            "pattern": "^[A-Z][A-Z0-9_]*$"
+          },
+          "t": {
+            "type": "string"
+          },
+          "locus": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*:[0-9]+(\\.[0-9]+)+[a-f]{0,2}$"
+          },
+          "to": {
+            "type": "string"
+          },
+          "quote": {
+            "type": "string",
+            "minLength": 4
+          },
+          "conf": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "why": {
+            "type": "string",
+            "maxLength": 240
+          },
+          "props": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "new_entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "handle",
+          "label",
+          "kind",
+          "locus",
+          "quote"
+        ],
+        "properties": {
+          "handle": {
+            "type": "string",
+            "pattern": "^new:[a-z_]+/[a-z0-9-]+$"
+          },
+          "label": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "class": {
+            "type": "string"
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "locus": {
+            "type": "string"
+          },
+          "quote": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "proposals": {
+      "type": "array"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "speakers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "raw",
+          "who"
+        ],
+        "properties": {
+          "raw": {
+            "type": "string",
+            "description": "the speaker line exactly as the batch lists it"
+          },
+          "who": {
+            "type": "string",
+            "description": "@handle | new:person/<slug> | new:group/<slug>"
+          },
+          "conf": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "why": {
+            "type": "string",
+            "maxLength": 240
+          }
+        }
+      }
+    },
+    "rejects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "handle",
+          "locus",
+          "why"
+        ],
+        "properties": {
+          "handle": {
+            "type": "string",
+            "pattern": "^@\\d+$"
+          },
+          "locus": {
+            "type": "string"
+          },
+          "why": {
+            "type": "string",
+            "maxLength": 240
+          }
+        }
+      }
+    }
+  }
+}

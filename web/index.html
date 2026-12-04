@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Viśvarūpa · The Cosmic Form of Indian Knowledge</title>
+    <meta name="description" content="An open-source knowledge graph of the Mahābhārata, Rāmāyaṇa, Vedas, Upaniṣads, Bhagavad Gītā and Kashmir Śaivism. Every connection cites the Sanskrit verse it stands on." />
+    <link rel="canonical" href="%VITE_SITE_URL%/" />
+    <!-- share card (Open Graph + X/Twitter); image rendered by pipeline/scripts/make_og.py -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Viśvarūpa" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:url" content="%VITE_SITE_URL%/" />
+    <meta property="og:title" content="Viśvarūpa · The Cosmic Form of Indian Knowledge" />
+    <meta property="og:description" content="%VITE_SACRED_TEXTS% in one open, verse-cited knowledge graph. Explore the 3D Cosmos, trace karma chains, and read every connection in the Sanskrit verse it stands on." />
+    <meta property="og:image" content="%VITE_SITE_URL%/og.jpg" />
+    <meta property="og:image:secure_url" content="%VITE_SITE_URL%/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Viśvarūpa: The Cosmic Form of Indian Knowledge, an open, verse-cited knowledge graph of %VITE_SACRED_TEXTS_LC%" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Viśvarūpa · The Cosmic Form of Indian Knowledge" />
+    <meta name="twitter:description" content="%VITE_SACRED_TEXTS% in one open, verse-cited knowledge graph. Every connection cites the Sanskrit verse it stands on." />
+    <meta name="twitter:image" content="%VITE_SITE_URL%/og.jpg" />
+    <meta name="twitter:image:alt" content="Viśvarūpa: The Cosmic Form of Indian Knowledge, an open, verse-cited knowledge graph of %VITE_SACRED_TEXTS_LC%" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#090807" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Tiro+Devanagari+Sanskrit&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // legacy #/… links (shared before clean URLs) → the same clean path, before the first paint
+      if (location.hash.indexOf("#/") === 0) history.replaceState(null, "", location.hash.slice(1) || "/");
+      try { var t = localStorage.getItem("vr-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+      // the cosmic stages (home, 3D Cosmos) open on obsidian in both themes: the opening screen matches them
+      if (/^\/(?:cosmos|observatory)?(?:\/|$)/.test(location.pathname)) document.documentElement.classList.add("boot-obsidian");
+    </script>
+    <style>
+      /* the opening screen (#boot): covers the page from the first paint until the first page is ready (src/lib/boot.ts),
+         so a reload never shows a half-built shell. Its seal appears only if the wait is long enough to notice. */
+      #boot { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; background: #0b0a08;
+        transition: opacity .34s cubic-bezier(.2, .7, .2, 1), visibility 0s linear .34s; }
+      html[data-theme="light"] #boot { background: #f1ebdf; }
+      html.boot-obsidian #boot { background: #090807; }
+      #boot.is-done { opacity: 0; visibility: hidden; pointer-events: none; }
+      .boot-in { display: grid; justify-items: center; gap: 18px; opacity: 0; animation: boot-in .6s ease-out .24s forwards; }
+      .boot-seal { position: relative; display: grid; place-items: center; width: 64px; height: 64px; }
+      .boot-seal img { width: 34px; height: 34px; }
+      .boot-ring { position: absolute; inset: 0; border-radius: 50%; border: 1px solid rgba(201, 164, 92, .16);
+        border-top-color: #c9a45c; animation: boot-turn 1.4s linear infinite; }
+      .boot-t { padding-left: .28em; font: 500 10.5px/1 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+        letter-spacing: .28em; text-transform: uppercase; color: #8f8775; }
+      .boot-slow { display: none; margin-top: 4px; font: 400 13px/1.4 Georgia, serif; font-style: italic; color: #8f8775; text-decoration: underline;
+        text-decoration-color: rgba(201, 164, 92, .45); text-underline-offset: 3px; }
+      #boot.is-slow .boot-slow { display: block; }
+      html[data-theme="light"]:not(.boot-obsidian) .boot-ring { border-color: rgba(142, 106, 36, .16); border-top-color: #8e6a24; }
+      html[data-theme="light"]:not(.boot-obsidian) .boot-t, html[data-theme="light"]:not(.boot-obsidian) .boot-slow { color: #716756; }
+      html[data-theme="light"]:not(.boot-obsidian) .boot-seal img { filter: brightness(.5) saturate(1.35) contrast(1.15); }
+      @keyframes boot-in { to { opacity: 1; } }
+      @keyframes boot-turn { to { transform: rotate(360deg); } }
+      @media (prefers-reduced-motion: reduce) { #boot { transition: none; } .boot-in { animation: none; opacity: 1; } .boot-ring { animation: none; } }
+    </style>
+    <noscript><style>#boot { display: none; }</style></noscript>
+  </head>
+  <body>
+    <div id="boot" aria-hidden="true">
+      <div class="boot-in">
+        <div class="boot-seal"><span class="boot-ring"></span><img src="/assets/visvarupa-mark.webp" width="34" height="34" alt="" fetchpriority="high" /></div>
+        <span class="boot-t">Viśvarūpa</span>
+        <a class="boot-slow" href="">Still opening · reload</a>
+      </div>
+    </div>
+    <div id="root"></div>
+    <noscript>
+      <p style="max-width: 36rem; margin: 18vh auto; padding: 0 20px; font: 17px/1.6 Georgia, serif; text-align: center; color: #c3b9a4;">
+        Viśvarūpa lets you read India’s Sacred Texts and see how their people and ideas connect. Please turn on JavaScript to open it.
+      </p>
+    </noscript>
+    <script>
+      // a network that never delivers the app still gets a way out, not an endless seal
+      setTimeout(function () { var b = document.getElementById("boot"); if (b) b.classList.add("is-slow"); }, 9000);
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

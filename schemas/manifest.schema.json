@@ -1,0 +1,288 @@
+{
+  "$defs": {
+    "CorpusDecl": {
+      "additionalProperties": false,
+      "properties": {
+        "edition": {
+          "title": "Edition",
+          "type": "string"
+        },
+        "id": {
+          "pattern": "^[a-z][a-z0-9-]{0,15}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "levels": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Levels",
+          "type": "array"
+        },
+        "passages": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Passages"
+        },
+        "sources": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Sources",
+          "type": "array"
+        },
+        "structure": {
+          "title": "Structure",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "edition",
+        "levels",
+        "structure"
+      ],
+      "title": "CorpusDecl",
+      "type": "object"
+    },
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "author": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Author"
+        },
+        "commit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Commit"
+        },
+        "id": {
+          "pattern": "^src:[a-z0-9][a-z0-9._-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "lang": {
+          "title": "Lang",
+          "type": "string"
+        },
+        "licence": {
+          "title": "Licence",
+          "type": "string"
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Notes"
+        },
+        "redistribute": {
+          "title": "Redistribute",
+          "type": "boolean"
+        },
+        "retrieved": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Retrieved"
+        },
+        "role": {
+          "enum": [
+            "primary-text",
+            "gloss",
+            "lexical",
+            "reference",
+            "commentary",
+            "adapter-source",
+            "alignment"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "sha256": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sha256"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url"
+        }
+      },
+      "required": [
+        "id",
+        "role",
+        "lang",
+        "title",
+        "licence",
+        "redistribute"
+      ],
+      "title": "Source",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "budgets": {
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "default": {},
+      "title": "Budgets",
+      "type": "object"
+    },
+    "contract": {
+      "const": "visvarupa.pack/1",
+      "default": "visvarupa.pack/1",
+      "title": "Contract",
+      "type": "string"
+    },
+    "corpora": {
+      "items": {
+        "$ref": "#/$defs/CorpusDecl"
+      },
+      "title": "Corpora",
+      "type": "array"
+    },
+    "coverage": {
+      "additionalProperties": true,
+      "default": {},
+      "title": "Coverage",
+      "type": "object"
+    },
+    "id": {
+      "pattern": "^[a-z][a-z0-9]{1,11}$",
+      "title": "Id",
+      "type": "string"
+    },
+    "licence": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Licence",
+      "type": "object"
+    },
+    "maintainers": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Maintainers",
+      "type": "array"
+    },
+    "ontology": {
+      "default": "ontology.json",
+      "title": "Ontology",
+      "type": "string"
+    },
+    "slug": {
+      "pattern": "^[a-z][a-z0-9-]{1,40}$",
+      "title": "Slug",
+      "type": "string"
+    },
+    "sources": {
+      "items": {
+        "$ref": "#/$defs/Source"
+      },
+      "title": "Sources",
+      "type": "array"
+    },
+    "thesis": {
+      "title": "Thesis",
+      "type": "string"
+    },
+    "title": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Title",
+      "type": "object"
+    },
+    "tradition": {
+      "title": "Tradition",
+      "type": "string"
+    },
+    "ui": {
+      "additionalProperties": true,
+      "default": {},
+      "title": "Ui",
+      "type": "object"
+    },
+    "version": {
+      "title": "Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "slug",
+    "version",
+    "title",
+    "tradition",
+    "thesis",
+    "corpora",
+    "sources",
+    "licence"
+  ],
+  "title": "Manifest",
+  "type": "object"
+}

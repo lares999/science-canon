@@ -1,0 +1,17 @@
+# Cloudflare Pages cache policy – hashed bundles and pack shards are immutable; pointers revalidate.
+/data/index.json
+  Cache-Control: public, max-age=0, must-revalidate
+/data/comparator.json
+  Cache-Control: public, max-age=0, must-revalidate
+/data/coverage.json
+  Cache-Control: public, max-age=0, must-revalidate
+/data/universe-3d.json
+  Cache-Control: public, max-age=0, must-revalidate
+/data/bridges/*
+  Cache-Control: public, max-age=0, must-revalidate
+/data/*/latest.json
+  Cache-Control: public, max-age=0, must-revalidate
+/build/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400

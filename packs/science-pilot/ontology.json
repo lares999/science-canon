@@ -1,0 +1,34 @@
+{
+  "extends": "core",
+  "kinds": {},
+  "predicates": {
+    "EQUIVALENT_TO": {
+      "domain": ["verse"],
+      "range": ["verse"],
+      "group": "science",
+      "style": "dashed",
+      "derived_ok": false
+    },
+    "PRECURSOR_OF": {
+      "domain": ["verse"],
+      "range": ["verse"],
+      "group": "science",
+      "style": "dashed",
+      "derived_ok": false
+    },
+    "ANALOGOUS_TO": {
+      "domain": ["verse"],
+      "range": ["verse"],
+      "group": "science",
+      "style": "dashed",
+      "derived_ok": false
+    },
+    "CONTRADICTS": {
+      "domain": ["verse"],
+      "range": ["verse"],
+      "group": "science",
+      "style": "dashed",
+      "derived_ok": false
+    }
+  }
+}

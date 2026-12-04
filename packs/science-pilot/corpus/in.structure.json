@@ -1,0 +1,27 @@
+{
+  "books": {},
+  "corpus": "in",
+  "levels": [
+    "text",
+    "section",
+    "claim"
+  ],
+  "sections": [],
+  "units": [
+    {
+      "path": "baudhayana.1",
+      "verses": [
+        "48",
+        "61"
+      ],
+      "name": null
+    },
+    {
+      "path": "surya.1",
+      "verses": [
+        "12"
+      ],
+      "name": null
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+/* ── Concept Evolution · /concepts/<hub> ─────────────────────────────────────────────────────────────────────
+   A horizontal tapestry of bookplates, one per Sacred Text in canonical sequence, threaded by one gilt hairline.
+   Hairlines, no glows; the pack accent is the plate's top rule. Phones: a vertical stack. */
+.cv { padding-bottom: 72px; }
+.cv-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 18px 32px; align-items: end; }
+.cv-head-main { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.cv-title { overflow-wrap: anywhere; }
+.cv-dev-title { margin: -4px 0 0; font-size: 26px; line-height: 1.3; color: var(--gilt); }
+.cv-span { margin: 0; font: 400 16px/1.5 var(--f-serif); color: var(--text-2); }
+.cv-span b { font: 600 19px/1 var(--f-display); color: var(--gilt); font-variant-numeric: lining-nums; }
+.cv-how { margin: 4px 0 0; max-width: 64ch; font: 400 14.5px/1.55 var(--f-serif); color: var(--text-3); }
+.cv-note { margin: 0; max-width: 78ch; font: 400 14px/1.55 var(--f-serif); color: var(--text-2); }
+.cv-note a { color: var(--gilt); }
+.cv-note-review { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.cv-st-review { color: var(--review); }
+.cv-head-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; align-items: center; }
+
+.cv-switch { display: flex; flex-wrap: wrap; gap: 6px; margin: 26px 0 4px; }
+.cv-switch a {
+  display: inline-flex; align-items: center; gap: 7px; height: 30px; padding: 0 11px; border: 1px solid var(--line-2);
+  border-radius: var(--r); font: 500 12.5px/1 var(--f-sans); color: var(--text-2); white-space: nowrap;
+  transition: border-color .15s, color .15s, background .15s;
+}
+.cv-switch a:hover { border-color: var(--line-3); color: var(--text); }
+.cv-switch a.on { border-color: var(--gilt-line); color: var(--gilt-2); background: var(--gilt-soft); }
+[data-theme="light"] .cv-switch a.on { color: var(--gilt); }
+.cv-switch-g { font-size: 10px; }
+.cv-switch-n { font: 500 10.5px/1 var(--f-mono); color: var(--text-3); padding-left: 2px; }
+.cv-switch a.on .cv-switch-n { color: var(--gilt); }
+
+/* the stage: a scroll-snapped track, edge buttons, the thread across every plate */
+.cv-stage { position: relative; margin-top: 18px; }
+.cv-nav { position: absolute; top: 0; z-index: 3; background: var(--bg); }  /* on the thread, clear of the plates */
+.cv-nav.prev { left: -16px; }
+.cv-nav.next { right: -16px; }
+.cv-nav:disabled { opacity: 0; pointer-events: none; }
+.cv-track {
+  display: flex; gap: 18px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory;
+  padding: 34px 2px 20px; scroll-padding-inline: 2px; scrollbar-width: thin; scrollbar-color: var(--line-3) transparent;
+}
+.cv-track:focus-visible { outline: 1px solid var(--gilt-line); outline-offset: 4px; }
+.cv-col {
+  position: relative; flex: 0 0 min(352px, 84vw); scroll-snap-align: start; display: flex; flex-direction: column; gap: 14px;
+  padding: 18px 18px 16px; background: var(--surface); border: 1px solid var(--line-2); border-top: 2px solid var(--pk);
+  border-radius: var(--r); box-shadow: inset 0 0 0 4px var(--surface), inset 0 0 0 5px var(--line);
+  transition: background .3s, border-color .3s;
+}
+/* the gilt thread: each plate draws its segment to the next one, so the line runs the length of the scroll */
+.cv-col::before { content: ""; position: absolute; top: -18px; left: 0; right: -19px; height: 1px; background: var(--gilt-line); }
+.cv-col:last-child::before { right: 50%; }
+.cv-col:first-child::before { left: 26px; }
+.cv-node {
+  position: absolute; top: -22px; left: 22px; width: 9px; height: 9px; transform: rotate(45deg);
+  background: var(--bg); border: 1px solid var(--pk);
+}
+.cv-col.echo { background: transparent; border-style: dashed; border-top: 2px dashed var(--pk); box-shadow: none; }
+.cv-col.echo .cv-node { border-style: dashed; }
+.cv-col.lit { background: var(--gilt-soft); border-color: var(--gilt-line); }
+
+.cv-col-hd { display: flex; align-items: center; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.cv-col-n { font-size: 30px; line-height: 1; color: var(--pk); min-width: 34px; }
+.cv-col-t { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.cv-col-text { font: 500 21px/1.1 var(--f-display); color: var(--text); }
+.cv-col-sub { font: 500 10px/1.2 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--text-3); }
+
+.cv-app { display: flex; flex-direction: column; gap: 10px; }
+.cv-app + .cv-app { padding-top: 12px; border-top: 1px solid var(--line); }
+.cv-ent { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+.cv-ent-g { font-size: 11px; }
+.cv-ent-l { font: 600 19px/1.15 var(--f-display); color: var(--text); border-bottom: 1px solid transparent; }
+.cv-ent-l:hover { color: var(--gilt); border-bottom-color: var(--gilt-line); }
+.cv-split { margin: 0; font: italic 400 13px/1.45 var(--f-serif); color: var(--text-3); }
+
+.cv-verse { display: flex; flex-direction: column; gap: 6px; padding-left: 12px; border-left: 1px solid color-mix(in srgb, var(--pk) 55%, transparent); }
+.cv-verse-hd { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; }
+.cv-verse-lab { font: 500 11.5px/1.3 var(--f-sans); color: var(--text-3); }
+.cv-dev { margin: 4px 0 0; font-size: 17px; line-height: 1.65; white-space: pre-line; color: var(--text); }
+.cv-iast { margin: 0; font-size: 14.5px; line-height: 1.55; white-space: pre-line; color: var(--text-2); }
+.cv-dev, .cv-iast { overflow-wrap: anywhere; }
+.cv-en { margin: 2px 0 0; font: 400 14px/1.55 var(--f-serif); color: var(--text-2); }
+.cv-en-sec { display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
+.cv-en-by { display: block; margin-top: 4px; font: 500 10px/1.3 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--text-3); }
+.cv-en .cv-en-by { width: fit-content; margin-top: 6px; font-size: 9.5px; letter-spacing: .16em; }
+.cv-en .cv-en-by::before { content: "— "; letter-spacing: 0; color: var(--text-4); }
+.cv-en-by.study { cursor: help; text-decoration: underline dotted var(--line-3); text-underline-offset: 3px; }
+.cv-addr { margin: 2px 0 0; font: italic 400 13px/1.5 var(--f-serif); color: var(--text-3); }
+.cv-link {
+  align-self: flex-start; padding: 0; border: 0; background: none; cursor: pointer; text-align: left;
+  font: 500 12.5px/1.4 var(--f-sans); color: var(--gilt); border-bottom: 1px solid transparent;
+}
+.cv-link:hover:not(:disabled) { border-bottom-color: var(--gilt-line); }
+.cv-link:disabled { color: var(--text-3); cursor: progress; }
+.btn.cv-read { align-self: flex-start; height: 28px; margin-top: 4px; font-size: 12px; }
+
+.cv-sec { margin-bottom: 6px; font: 500 10px/1.2 var(--f-sans); letter-spacing: .18em; text-transform: uppercase; color: var(--text-3); }
+.cv-ties ul, .cv-res ul { list-style: none; margin: 0; padding: 0; }
+.cv-ties li {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; padding: 6px 0; border-top: 1px solid var(--line);
+  font: 400 13px/1.45 var(--f-sans); color: var(--text-2);
+}
+.cv-ties li.rv { border-top-style: dashed; }
+
+.cv-res { padding-top: 10px; border-top: 1px solid var(--gilt-line); }
+.cv-res-item { display: flex; flex-direction: column; gap: 5px; padding: 8px 0 10px; }
+.cv-res-item + .cv-res-item { border-top: 1px solid var(--line); }
+.cv-res-go {
+  display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 8px; padding: 0; border: 0; background: none; cursor: pointer;
+  text-align: left; color: var(--text);
+}
+.cv-res-go:disabled { cursor: default; }
+.cv-res-go:hover:not(:disabled) .cv-res-other { color: var(--gilt); }
+.cv-res-dir { color: var(--gilt); font-size: 14px; }
+.cv-res-other { font: 600 16px/1.2 var(--f-display); transition: color .15s; }
+.cv-res-text { font: 500 10px/1.2 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--text-3); }
+.cv-res-loci { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.cv-res-sep { color: var(--text-3); font-size: 12px; }
+.cv-res-q { margin: 0; font-size: 13.5px; line-height: 1.45; }
+.cv-res-q .mono { font-size: 10.5px; color: var(--text-3); }
+.cv-res-why { margin: 2px 0 2px; font: 400 13px/1.5 var(--f-serif); color: var(--text-2); }
+.cv-echo-note { margin: 0; font: italic 400 14px/1.5 var(--f-serif); color: var(--text-3); }
+
+.cv-doc { margin-top: 30px; max-width: 980px; }
+.cv-doc ul { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; }
+.cv-doc li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 10px 12px; border: 1px solid var(--line-2); border-radius: var(--r); background: var(--surface); }
+.cv-doc li.rv { border-style: dashed; }
+.cv-doc li p { flex-basis: 100%; margin: 0; font: 400 13px/1.5 var(--f-serif); color: var(--text-2); }
+.cv-doc-p { font: 500 10.5px/1.2 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--gilt); }
+.cv-foot { margin-top: 30px; padding-top: 16px; border-top: 1px solid var(--line); }
+.cv-foot p { margin: 0; max-width: 92ch; font: 400 13px/1.6 var(--f-serif); color: var(--text-3); }
+.cv-res-key, .cv-echo-key { padding: 0 5px; border: 1px solid var(--gilt-line); border-radius: 2px; color: var(--gilt); font-style: normal; }
+.cv-echo-key { border-style: dashed; }
+.cv-missing { display: flex; flex-direction: column; gap: 14px; }
+.cv-near { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.cv-near a { color: var(--gilt); }
+
+@media (max-width: 1100px) { .cv-head { grid-template-columns: 1fr; } .cv-head-actions { justify-content: flex-start; } }
+/* below 1024 px the flagship concepts are one swipeable, snapping strip instead of several wrapped rows */
+@media (max-width: 1023.98px) {
+  .cv-switch {
+    flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scrollbar-width: none;
+    margin-inline: -16px; padding: 2px 16px 6px; scroll-padding-inline: 16px;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 16px, #000 calc(100% - 28px), transparent);
+    mask-image: linear-gradient(90deg, transparent 0, #000 16px, #000 calc(100% - 28px), transparent);
+  }
+  .cv-switch::-webkit-scrollbar { display: none; }
+  .cv-switch a { flex: none; scroll-snap-align: start; height: 40px; padding: 0 13px; border-radius: 20px; font-size: 13px; }
+  .cv-head-actions .btn { min-height: 44px; }
+}
+/* below 900 px: the Sacred Texts stack in canonical order down a golden timeline spine */
+@media (max-width: 899.98px) {
+  .cv-stage { margin-top: 12px; }
+  .cv-track { position: relative; display: grid; gap: 18px; overflow: visible; scroll-snap-type: none; padding: 8px 0 0 26px; }
+  .cv-track::before {
+    content: ""; position: absolute; left: 8px; top: 22px; bottom: 26px; width: 1px;
+    background: linear-gradient(180deg, transparent, var(--gilt-line) 6%, var(--gilt-line) 94%, transparent);
+  }
+  .cv-col { flex: none; scroll-snap-align: none; padding: 16px 16px 14px; }
+  .cv-col::before, .cv-nav { display: none; }
+  .cv-node { display: block; top: 24px; left: -23px; width: 9px; height: 9px; }
+  .cv-col-n { font-size: 26px; min-width: 28px; }
+  .cv-dev { font-size: 18px; }
+  .cv-iast { font-size: 15.5px; }
+  .cv-en { font-size: 15px; }
+  .btn.cv-read { height: 40px; }
+  .cv-link { min-height: 32px; }
+}
+@media (prefers-reduced-motion: reduce) { .cv-col, .cv-switch a { transition: none; } }

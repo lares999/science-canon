@@ -1,0 +1,344 @@
+/* ── Karma Chain Tracer ─────────────────────────────────────────────────────────────────────────────────────
+   One lens (views/chains/ChainsLens.tsx) in two hosts: the #/chains page (.kc-lens.is-page, under its banner)
+   and the Mahābhārata / Rāmāyaṇa study workspace tab (.kc-lens.is-embed). --kc-top is where sticky parts
+   (filter rail, stepper) stop: under the nav on the page, under the nav + the 60 px workspace tab bar embedded. */
+
+.kc-lens { --kc-top: var(--nav-h); min-width: 0; }
+.kc-lens.is-embed {
+  --kc-top: calc(var(--nav-h) + 60px);
+  max-width: var(--maxw); margin: 0 auto; padding: 26px var(--gutter) 80px;
+}
+
+/* breadcrumb back to the Sacred Texts pillar (page only) */
+.kc-crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: -12px 0 16px; color: var(--text-4); }
+.kc-crumbs a { color: var(--text-3); transition: color .15s; }
+.kc-crumbs a:hover { color: var(--gilt); }
+.kc-crumbs [aria-current] { color: var(--text-2); }
+.kc-ws-link { align-self: flex-start; color: var(--gilt); border-bottom: 1px solid var(--gilt-line); padding-bottom: 1px; }
+.kc-ws-link:hover { border-bottom-color: var(--gilt); }
+
+/* embedded header strip: identity · live counts · full-page link */
+.kc-lens-hd {
+  display: flex; align-items: center; gap: 14px 32px; flex-wrap: wrap;
+  padding-bottom: 18px; margin-bottom: 20px; border-bottom: 1px solid var(--line-2);
+}
+.kc-lens-id { display: flex; flex-direction: column; gap: 6px; min-width: 0; flex: 1 1 320px; }
+.kc-lens-sub { font: italic 400 15px/1.4 var(--f-serif); color: var(--text-2); }
+.kc-lens-full { flex: none; }
+.kc-stats.compact { gap: 26px; }
+.kc-stats.compact dd { font-size: 26px; }
+
+.kc-none { padding: 22px 0; }
+
+.kc-banner { margin-bottom: 34px; }
+.kc-banner .eb-stage { height: clamp(300px, 30vw, 540px); }
+.kc-banner .eb-art img.art { object-position: center 50%; }
+
+.kc-hero {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px 56px; align-items: end;
+  padding-bottom: 30px; margin-bottom: 44px;
+  border-bottom: 1px solid var(--line-2); box-shadow: 0 3px 0 -2px var(--line);
+}
+.kc-lede { max-width: 78ch; font-size: 17.5px; }
+.kc-hero-side { display: flex; flex-direction: column; align-items: flex-end; gap: 22px; }
+.kc-hero-side .seg button { display: inline-flex; align-items: center; padding: 9px 14px; }
+.kc-stats { display: flex; gap: 34px; margin: 0; }
+.kc-stats > div { display: flex; flex-direction: column; gap: 4px; align-items: flex-end; }
+.kc-stats dt { font: 500 10px/1.2 var(--f-sans); letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-3); }
+.kc-stats dd { margin: 0; font-size: 34px; line-height: 1; color: var(--text); }
+
+.kc-section { margin-bottom: 56px; }
+.kc-section.compact { margin-bottom: 26px; }
+.kc-feat-hd { display: flex; align-items: baseline; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; margin-bottom: 12px; }
+.kc-featured { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+.kc-featured.compact { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.kc-featured.compact .kc-feat { gap: 10px; padding: 14px 16px 12px; }
+.kc-featured.compact .kc-feat-top { min-height: 24px; }
+.kc-featured.compact .kc-feat-title { font-size: 17.5px; }
+.kc-feat {
+  display: flex; flex-direction: column; gap: 14px; padding: 20px 22px 18px; color: var(--text);
+  transition: border-color .15s, background .15s;
+}
+.kc-feat:hover { border-color: var(--line-3); }
+.kc-feat.on { border-color: var(--gilt-line); background: var(--surface-2); }
+.kc-feat-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 30px; }
+.kc-feat-title { font: 600 22px/1.2 var(--f-display); }
+.kc-feat-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
+
+.kc-t-mid { color: var(--text-3); }
+.kc-arr { color: var(--text-4); font-family: var(--f-sans); font-weight: 400; }
+
+/* mechanic badges (sliced icons + labels) and figure medallion stacks */
+.kc-mechs { display: inline-flex; flex-wrap: wrap; gap: 4px 12px; }
+.kc-mech { display: inline-flex; align-items: center; gap: 5px; font: 500 10.5px/1.4 var(--f-sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-2); }
+.kc-item .kc-mechs { gap: 3px; }
+.kc-figstack { display: inline-flex; flex: none; padding-left: 8px; }
+.kc-figstack img.medallion { margin-left: -8px; box-shadow: 0 0 0 1.5px var(--surface), 0 0 0 2.5px var(--gilt-line); }
+.kc-glyph { display: inline-block; line-height: 1; font-style: normal; }
+
+/* one-line schematic: kind marks joined by solid (explicit) or dashed (implied) rules */
+.kc-spine { display: flex; align-items: center; min-height: 16px; }
+.kc-spine-seg { display: flex; align-items: center; flex: 1 1 0; min-width: 0; }
+.kc-spine-seg:last-child { flex: 0 0 auto; }
+.kc-spine i { font-style: normal; font-size: 10.5px; line-height: 1; flex: none; }
+.kc-spine-mark { display: inline-flex; flex: none; }
+.kc-spine b { flex: 1; min-width: 3px; max-width: 30px; height: 0; margin: 0 4px; border-top: 1px solid var(--vermilion); }
+.kc-spine b.implied { border-top-style: dashed; border-top-color: var(--review); }
+
+/* ── layout ── */
+.kc-layout { display: grid; grid-template-columns: minmax(320px, 410px) minmax(0, 1fr); gap: clamp(32px, 3.4vw, 64px); align-items: start; }
+.is-embed .kc-layout { grid-template-columns: minmax(270px, 330px) minmax(0, 1fr); gap: clamp(24px, 2.6vw, 48px); }
+.kc-side {
+  position: sticky; top: calc(var(--kc-top) + 20px); max-height: calc(100dvh - var(--kc-top) - 40px);
+  display: flex; flex-direction: column; min-height: 0;
+}
+.kc-main { min-width: 0; scroll-margin-top: calc(var(--kc-top) + 12px); }
+
+/* ── filters ── */
+.kc-filters { display: flex; flex-direction: column; gap: 14px; padding: 16px; background: var(--surface); border: 1px solid var(--line-2); border-radius: var(--r); }
+.kc-f-row { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.kc-f-row .eyebrow b { color: var(--text); letter-spacing: 0; margin-left: 4px; }
+.kc-f-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.kc-f-grid select.field { padding: 6px 8px; font-size: 12.5px; }
+.kc-filters input[type="range"] { width: 100%; accent-color: var(--gilt); margin: 6px 0 0; }
+.kc-filters .seg button { padding: 7px 10px; }
+.kc-togs { display: flex; flex-wrap: wrap; gap: 6px; }
+.kc-tog {
+  display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 9px 0 7px; border: 1px solid var(--line-2);
+  border-radius: var(--r); background: transparent; color: var(--text-2); cursor: pointer; font: 500 12px/1 var(--f-sans);
+  transition: border-color .15s, background .15s;
+}
+.kc-tog:hover:not(:disabled) { border-color: var(--line-3); }
+.kc-tog[aria-pressed="true"] { border-color: var(--gilt-line); background: var(--gilt-soft); color: var(--text); }
+.kc-tog:disabled { opacity: .38; cursor: default; }
+.kc-tog-n { font: 500 10.5px/1 var(--f-mono); color: var(--text-4); }
+.kc-reset { background: none; border: 0; padding: 0; color: var(--gilt); cursor: pointer; font: 500 12px/1 var(--f-sans); }
+.kc-reset:hover { text-decoration: underline; }
+
+/* compact rail (workspace): one row of mechanic cells, one row of selects, the count */
+.kc-filters.compact { gap: 12px; padding: 12px; }
+.kc-mtogs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border: 1px solid var(--line-2); border-radius: var(--r); overflow: hidden; }
+.kc-mtog {
+  display: flex; flex-direction: column; align-items: center; gap: 3px; min-width: 0; padding: 7px 2px 6px;
+  border: 0; border-right: 1px solid var(--line); background: transparent; color: var(--text-3); cursor: pointer;
+  transition: background .15s, color .15s;
+}
+.kc-mtog:last-child { border-right: 0; }
+.kc-mtog:hover:not(:disabled) { background: var(--surface-2); color: var(--text-2); }
+.kc-mtog[aria-pressed="true"] { background: var(--gilt-soft); color: var(--text); box-shadow: inset 0 -2px 0 var(--gilt); }
+.kc-mtog:disabled { opacity: .36; cursor: default; }
+.kc-mtog-top { display: inline-flex; align-items: center; gap: 4px; }
+.kc-mtog-top b { font-size: 11px; font-weight: 500; color: var(--text-2); }
+.kc-mtog-lab { max-width: 100%; overflow: hidden; text-overflow: ellipsis; font: 500 9px/1.2 var(--f-sans); letter-spacing: .08em; text-transform: uppercase; }
+.kc-f-sel { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.5fr) minmax(0, 1fr); gap: 8px; }
+.kc-f-sel label { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.kc-f-sel .eyebrow { font-size: 9.5px; letter-spacing: .16em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.kc-f-sel select.field { padding: 5px 6px; font-size: 12px; min-width: 0; }
+.kc-f-count { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+
+/* ── list ── */
+.kc-list { list-style: none; margin: 12px 0 0; padding: 0; overflow-y: auto; flex: 1 1 auto; min-height: 0; border-top: 1px solid var(--line-2); scrollbar-width: thin; }
+.kc-item {
+  display: flex; flex-direction: column; gap: 8px; padding: 13px 12px 13px 14px;
+  border-bottom: 1px solid var(--line); border-left: 2px solid transparent; transition: background .15s, border-color .15s;
+}
+.kc-item:hover { background: var(--surface); }
+.kc-item.on { border-left-color: var(--gilt); background: var(--surface); }
+.kc-item-title { font: 400 14px/1.45 var(--f-serif); color: var(--text-2); }
+.kc-item .kc-t-end { color: var(--text); }
+.kc-item.on .kc-item-title { color: var(--text); }
+.kc-item-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: 11.5px; color: var(--text-3); }
+.kc-item-books { color: var(--text-3); }
+.kc-ratio { display: inline-flex; align-items: center; gap: 6px; }
+.kc-ratio .mono { font-size: 11px; }
+.kc-ratio-track { position: relative; width: 54px; height: 3px; background: var(--line-2); overflow: hidden; }
+.kc-ratio-track > span { position: absolute; inset: 0; background: var(--vermilion); transform-origin: left center; }
+.is-embed .kc-item { padding: 11px 10px 11px 12px; gap: 6px; }
+.is-embed .kc-item-title { font-size: 13.5px; }
+
+/* ── diagram ── */
+.kc-d-head { display: flex; flex-direction: column; gap: 12px; padding-bottom: 18px; }
+.kc-d-titlerow { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.kc-d-title { font-size: clamp(26px, 2.6vw, 40px); min-width: 0; overflow-wrap: anywhere; }
+.kc-diagram.compact .kc-d-title { font-size: clamp(24px, 2.1vw, 34px); }
+.kc-mech-tag { display: inline-flex; align-items: center; gap: 5px; font: 500 10.5px/1.6 var(--f-sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-2); }
+
+.kc-stepper {
+  position: sticky; top: var(--kc-top); z-index: 5;
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 16px; align-items: center;
+  padding: 10px 0; border-top: 1px solid var(--line-2); border-bottom: 1px solid var(--line);
+  background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(8px);
+}
+.kc-stepper .btn:disabled { opacity: .35; cursor: default; }
+.kc-stepper-r { display: flex; align-items: center; gap: 8px; }
+.kc-ignite-btn { border-color: var(--gilt-line); color: var(--gilt); }
+.kc-ignite-btn:hover, .kc-ignite-btn.on { background: var(--gilt-soft); color: var(--gilt); }
+.kc-progress { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.kc-ticks { display: flex; gap: 3px; }
+.kc-tick { flex: 1 1 0; min-width: 0; height: 20px; padding: 0; border: 0; background: transparent; cursor: pointer; display: flex; align-items: center; }
+.kc-tick > span { position: relative; display: block; width: 100%; height: 3px; overflow: hidden; background: var(--line-2); }
+.kc-tick:hover > span { background: var(--line-3); }
+/* the tick track ignites with the thread (scaleX reveal, same stagger as the rail) */
+.kc-tick > span > i {
+  position: absolute; inset: 0; background: var(--gilt); transform-origin: left center; transform: scaleX(0);
+  transition: transform .22s var(--ease-out);
+}
+.kc-tick.past > span > i, .kc-tick.on > span > i { transform: none; transition: transform .38s var(--ease-out) var(--ig-d, 0ms); }
+.kc-tick.past > span > i { opacity: .7; }
+.kc-tick.on > span { height: 5px; }
+.kc-hop { font-size: 11.5px; color: var(--text-2); text-align: center; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* ── the flow: rail (node + thread) | card, then wire | hop ──
+   Rail geometry is fixed so the ignition thread can run from node centre to node centre:
+   padding 10 + number 16 + gap 6 + half node 18 = 50px (--nc). */
+.kc-flow { list-style: none; margin: 26px 0 0; padding: 0; --rail: 64px; --nc: 50px; }
+.kc-step { position: relative; display: grid; grid-template-columns: var(--rail) minmax(0, 1fr); column-gap: 20px; }
+
+.kc-rail { position: relative; z-index: 2; grid-column: 1; grid-row: 1; display: flex; flex-direction: column; align-items: center; padding-top: 10px; }
+.kc-num { position: relative; height: 16px; line-height: 16px; padding: 0 4px; font-size: 10.5px; color: var(--text-4); margin-bottom: 6px; background: var(--bg); }
+.kc-step.reached .kc-num { color: var(--gilt); }
+.kc-node {
+  position: relative; width: 36px; height: 36px; flex: none; display: grid; place-items: center; padding: 0;
+  border: 1px solid var(--line-3); border-radius: 2px; background: var(--surface); line-height: 1; cursor: pointer;
+}
+.kc-step.mech .kc-node { border-radius: 50%; border-color: color-mix(in srgb, var(--vermilion) 70%, transparent); }
+/* gilt ring on every node the thread has reached (opacity only; waits for the thread to arrive) */
+.kc-node::after {
+  content: ""; position: absolute; inset: -4px; border: 1px solid var(--gilt); border-radius: inherit; opacity: 0;
+  transition: opacity .18s linear;
+}
+.kc-step.reached .kc-node::after { opacity: 1; transition: opacity .3s var(--ease-out) var(--nd-d, 0ms); }
+.kc-node.on { box-shadow: 0 0 0 7px var(--gilt-soft); }
+.kc-rail-line { flex: 1; min-height: 14px; width: 0; margin-top: 6px; border-left: 1.5px solid color-mix(in srgb, var(--vermilion) 70%, transparent); }
+.kc-rail.implied .kc-rail-line { border-left-style: dashed; border-left-color: color-mix(in srgb, var(--review) 55%, transparent); }
+
+/* Karma Chain Ignition: one gold segment per hop, revealed top → bottom (translate inside a clipping sleeve) */
+.kc-ignite {
+  position: absolute; z-index: 1; left: calc(var(--rail) / 2 - 1px); top: var(--nc); bottom: calc(-1 * var(--nc));
+  width: 2px; overflow: hidden; pointer-events: none;
+}
+.kc-ignite > i {
+  display: block; height: 100%; background: var(--gilt); transform: translate3d(0, -101%, 0);
+  transition: transform .16s linear var(--ig-d, 0ms);
+}
+.kc-ignite.implied > i { background: repeating-linear-gradient(to bottom, var(--gilt) 0 6px, transparent 6px 10px); }
+.kc-step.lit .kc-ignite > i { transform: none; transition: transform .42s cubic-bezier(.45, .05, .55, .95) var(--ig-d, 0ms); }
+
+.kc-card {
+  grid-column: 2; grid-row: 1; display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px;
+  padding: 16px 20px 18px; background: var(--surface); border: 1px solid var(--line-2);
+  border-radius: var(--r); cursor: pointer; transition: border-color .15s, background .15s, opacity .2s;
+}
+.kc-card.has-figs { grid-template-columns: minmax(0, 1fr) auto; }
+.kc-card:hover { border-color: var(--line-3); }
+.kc-step.on .kc-card { border-color: var(--gilt-line); background: var(--surface-2); }
+.kc-step.mech .kc-card { border-top: 2px solid var(--vermilion); }
+.kc-card-main { min-width: 0; }
+.kc-card-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.kc-card-kind { display: inline-flex; align-items: center; gap: 7px; color: var(--text-2); }
+.kc-card.hit { box-shadow: inset 3px 0 0 var(--gilt); }
+.kc-cast-hit .chip { border-color: var(--gilt); background: var(--gilt-soft); }
+a.locus.kc-verse { text-decoration: none; }
+.kc-ent {
+  width: 24px; height: 24px; padding: 0; display: grid; place-items: center; border: 1px solid var(--line-2); border-radius: 50%;
+  background: transparent; color: var(--text-3); font-size: 12px; line-height: 1; cursor: pointer;
+}
+.kc-ent:hover { color: var(--text); border-color: var(--line-3); }
+.kc-card-title { font: 600 24px/1.18 var(--f-display); margin: 8px 0 0; color: var(--text); }
+.kc-cast { margin: 12px 0 0; display: grid; gap: 8px; }
+.kc-cast > div { display: grid; grid-template-columns: 118px minmax(0, 1fr); gap: 10px; align-items: baseline; }
+.kc-cast dt { font: 500 10px/1.3 var(--f-sans); letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-3); }
+.kc-cast dd { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.kc-card-figs { display: flex; align-items: flex-start; gap: 14px; padding-left: 18px; border-left: 1px solid var(--line); }
+.kc-fig {
+  display: flex; flex-direction: column; align-items: center; gap: 7px; padding: 2px 0 0; border: 0; background: transparent;
+  cursor: pointer; color: var(--text-2); font: 500 10px/1.2 var(--f-sans); letter-spacing: .14em; text-transform: uppercase;
+}
+.kc-fig img.medallion { box-shadow: 0 0 0 1px var(--gilt-line), 0 0 0 4px var(--surface), 0 0 0 5px var(--line-2); transition: transform .3s var(--ease-out); }
+.kc-step.on .kc-fig img.medallion { box-shadow: 0 0 0 1px var(--gilt), 0 0 0 4px var(--surface-2), 0 0 0 5px var(--gilt-line); }
+.kc-fig:hover { color: var(--gilt); }
+.kc-fig:hover img.medallion { transform: scale(1.04); }
+
+.kc-wire { position: relative; z-index: 2; grid-column: 1; grid-row: 2; display: flex; flex-direction: column; align-items: center; color: color-mix(in srgb, var(--vermilion) 70%, transparent); }
+.kc-wire.implied { color: color-mix(in srgb, var(--review) 55%, transparent); }
+.kc-wire-line { flex: 1; width: 0; min-height: 30px; border-left: 1.5px solid currentColor; }
+.kc-wire.implied .kc-wire-line { border-left-style: dashed; }
+.kc-wire-heads { position: relative; display: block; width: 11px; height: 7px; margin: -1px 0 3px; }
+.kc-wire-head { position: absolute; inset: 0; display: block; overflow: visible; }
+.kc-wire-head path { fill: none; stroke: currentColor; stroke-width: 1.4; }
+.kc-wire-head.lit { opacity: 0; transition: opacity .12s linear; }
+.kc-wire-head.lit path { stroke: var(--gilt); stroke-width: 1.8; }
+.kc-step.lit .kc-wire-head.lit { opacity: 1; transition: opacity .2s linear calc(var(--ig-d, 0ms) + 300ms); }
+
+.kc-link { grid-column: 2; grid-row: 2; position: relative; display: flex; flex-direction: column; gap: 10px; padding: 18px 0 24px 18px; cursor: pointer; }
+.kc-link::before { content: ""; position: absolute; left: -48px; top: 31px; width: 40px; border-top: 1px solid var(--line-3); }
+.kc-step.lit .kc-link::before { border-top-color: var(--gilt-line); }
+.kc-link-hd { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 10px; }
+.kc-pred {
+  background: none; border: 0; padding: 0; cursor: pointer; font: italic 500 23px/1.1 var(--f-display); color: var(--vermilion);
+  text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 4px; transition: text-decoration-color .15s;
+}
+.kc-link.implied .kc-pred { color: var(--review); }
+.kc-link:hover .kc-pred, .kc-pred:focus-visible { text-decoration-color: currentColor; }
+.kc-quote { font-size: 15.5px; max-width: 70ch; }
+.kc-link-ft { gap: 10px; }
+.kc-prov { background: none; border: 0; padding: 0; cursor: pointer; color: var(--text-3); font: 500 12px/1 var(--f-sans); }
+.kc-prov:hover, .kc-prov:focus-visible { color: var(--gilt); }
+
+.kc-step.ahead .kc-card, .kc-step.ahead .kc-link { opacity: .62; }
+.kc-step.ahead .kc-card:hover, .kc-step.ahead .kc-link:hover, .kc-step.ahead .kc-card:focus-within, .kc-step.ahead .kc-link:focus-within { opacity: 1; }
+.kc-step.lead .kc-pred { text-decoration-color: var(--gilt-line); }
+
+.kc-legend { margin: 18px 0 0; padding-top: 14px; border-top: 1px solid var(--line); line-height: 1.9; }
+.kc-lg { display: inline-block; width: 26px; height: 0; vertical-align: middle; margin: 0 6px 0 10px; border-top: 1.5px solid var(--vermilion); }
+.kc-lg:first-child { margin-left: 0; }
+.kc-lg.lit { border-top: 2px solid var(--gilt); }
+.kc-lg.implied { border-top-style: dashed; border-top-color: var(--review); }
+
+@media (max-width: 1280px) {
+  .is-embed .kc-stats.compact { gap: 20px; }
+  .kc-card.has-figs { grid-template-columns: minmax(0, 1fr); }
+  .kc-card-figs { padding: 12px 0 0; border-left: 0; border-top: 1px solid var(--line); }
+  .kc-fig { flex-direction: row; gap: 10px; }
+  .kc-fig img.medallion { width: 44px; height: 44px; }
+}
+@media (max-width: 900px) {
+  .kc-banner { margin-bottom: 24px; }
+  .kc-hero { grid-template-columns: 1fr; gap: 22px; margin-bottom: 28px; }
+  .kc-lede { font-size: 16px; }
+  .kc-hero-side { align-items: flex-start; }
+  .kc-stats > div { align-items: flex-start; }
+  .kc-stats dd { font-size: 28px; }
+  .kc-layout, .is-embed .kc-layout { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .kc-lens.is-embed { padding: 20px 16px 64px; }
+  .kc-lens-hd { gap: 12px 20px; }
+  .kc-lens-id { flex-basis: 100%; }
+  .kc-stats.compact dd { font-size: 22px; }
+  .kc-lens-full { margin-left: auto; }
+  .kc-crumbs { margin-top: -6px; }
+  /* featured: a swipeable strip (scrolls inside itself, never the page) instead of four stacked plates */
+  .kc-featured, .kc-featured.compact {
+    display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
+    margin: 0 -16px; padding: 0 16px 8px; scroll-padding-left: 16px; scrollbar-width: none;
+  }
+  .kc-featured::-webkit-scrollbar { display: none; }
+  .kc-featured > .kc-feat { flex: 0 0 min(82%, 320px); scroll-snap-align: start; }
+  .kc-section { margin-bottom: 32px; }
+  .kc-hint { display: none; }
+  .kc-side { position: static; max-height: none; }
+  .kc-list { max-height: 52vh; }
+  .kc-flow { --rail: 38px; --nc: 25px; }
+  .kc-step { column-gap: 12px; }
+  .kc-num { display: none; }
+  .kc-node { width: 30px; height: 30px; }
+  .kc-link { padding-left: 12px; }
+  .kc-link::before { left: -26px; width: 22px; top: 30px; }
+  .kc-cast > div { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .kc-hide-sm { display: none; }
+  .kc-pred { font-size: 20px; }
+  .kc-card { padding: 14px 14px 16px; }
+  .kc-card-title { font-size: 21px; }
+  .kc-d-titlerow { align-items: flex-start; }
+  .kc-d-titlerow .kc-figstack img.medallion { width: 30px; height: 30px; }
+  .kc-feat-title { font-size: 20px; }
+}

@@ -1,0 +1,80 @@
+/* ── Save Card + Copy Link (components/ShareCard.tsx) ─────────────────────────────────────────────────────────── */
+.share-actions { position: relative; display: inline-flex; align-items: center; gap: 6px; flex-wrap: nowrap; }
+.share-actions .share-btn svg { flex: none; }
+.share-actions .share-btn.on { border-color: var(--gilt-line); color: var(--gilt); background: var(--gilt-soft); }
+.share-actions .share-btn.done { border-color: var(--gilt-line); color: var(--gilt); }
+
+/* compact: icon-only, quiet until the row is hovered or the button focused (always visible on touch screens) */
+.share-actions.compact { gap: 2px; }
+.share-actions.compact .btn {
+  width: 26px; height: 26px; padding: 0; justify-content: center; border-color: transparent; color: var(--text-4);
+  opacity: .7;
+}
+.share-actions.compact .btn:hover, .share-actions.compact .btn:focus-visible, .share-actions.compact .btn.on {
+  opacity: 1; color: var(--gilt); border-color: var(--gilt-line);
+}
+.ex-verse:hover .share-actions.compact .btn, .ex-verse.on .share-actions.compact .btn { color: var(--text-2); opacity: 1; }
+@media (hover: none) { .share-actions.compact .btn { opacity: 1; color: var(--text-3); } }
+.share-toast {
+  position: absolute; left: 0; top: calc(100% + 4px); z-index: 7; white-space: nowrap; pointer-events: none;
+  font: 500 11px/1 var(--f-sans); color: var(--gilt); background: var(--surface); border: 1px solid var(--gilt-line);
+  border-radius: var(--r); padding: 5px 7px;
+}
+
+/* the popover (portal on <body>): a small bookplate of its own */
+.share-pop {
+  position: fixed; z-index: 70; width: 304px; max-width: calc(100vw - 16px); max-height: calc(100dvh - 16px); overflow: auto;
+  display: flex; flex-direction: column; gap: 12px; padding: 14px 14px 12px;
+  background: var(--surface); color: var(--text); border: 1px solid var(--gilt-line); border-radius: var(--r);
+  box-shadow: var(--shadow);
+}
+.share-pop::after { content: ""; position: absolute; inset: 4px; border: 1px solid var(--line); pointer-events: none; border-radius: 1px; }
+.share-pop > * { position: relative; z-index: 1; }
+.share-pop.sheet {
+  left: 8px; right: 8px; bottom: max(8px, env(safe-area-inset-bottom)); top: auto; width: auto; max-width: none;
+  max-height: calc(100svh - 24px);
+}
+.share-pop-hd { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.share-pop-hd .eyebrow { color: var(--gilt); }
+.share-x.btn.icon { width: 26px; height: 26px; font-size: 12px; }
+
+.share-seg { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
+.share-seg button { display: grid; gap: 3px; padding: 8px 9px; text-align: left; }
+.share-seg button b { font: 600 12px/1.1 var(--f-sans); color: var(--text-2); }
+.share-seg button span { font: 400 10.5px/1.25 var(--f-sans); color: var(--text-3); }
+.share-seg button.on { background: var(--gilt-soft); box-shadow: inset 0 -1px 0 var(--gilt); }
+.share-seg button.on b { color: var(--gilt); }
+
+.share-prev {
+  display: grid; place-items: center; min-height: 160px; padding: 12px; border-radius: var(--r);
+  background: #070605; border: 1px solid var(--line-2);
+}
+.share-prev.story { min-height: 269px; }
+.share-prev canvas { display: block; max-width: 100%; height: auto; box-shadow: 0 18px 40px -18px rgba(0, 0, 0, .9); }
+.share-prev-sk { width: 196px; height: 245px; }
+.share-prev.landscape .share-prev-sk { width: 268px; height: 141px; }
+
+.share-pop-ft { display: flex; gap: 8px; }
+.share-pop-ft .btn { flex: 1; justify-content: center; height: 34px; }
+.share-pop-ft .btn:disabled { opacity: .55; cursor: progress; }
+.share-status { margin: 0; font: 400 11.5px/1.4 var(--f-sans); color: var(--text-3); }
+.share-status.ok { color: var(--gilt); }
+.share-status.err { color: var(--vermilion); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .share-pop { animation: share-in .16s ease-out; }
+  @keyframes share-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+}
+
+/* hosts: the Cited-verse header and the Entity Focus actions wrap rather than squeeze on phones */
+.ex-vfocus-hd { flex-wrap: wrap; row-gap: 12px; }
+.ex-vfocus-share { margin-left: auto; display: inline-flex; }
+@media (max-width: 640px) { .ex-vfocus-share { order: 3; flex-basis: 100%; margin-left: 0; } }
+.ex-verse-addr .share-actions.compact { margin-left: -5px; }
+@media (max-width: 900px) { .ex-verse-addr .share-actions.compact { margin-left: auto; } }
+/* Save Card · Copy Link are finger-sized wherever a phone or tablet reads (44 px targets) */
+@media (max-width: 1023.98px) {
+  .share-actions .btn { min-height: 44px; }
+  .share-actions.compact { gap: 0; }
+  .share-actions.compact .btn { width: 44px; height: 44px; }
+}

@@ -1,0 +1,44 @@
+[project]
+name = "visvarupa"
+version = "0.1.0"
+description = "Federated, provenance-first knowledge graphs of classical Indian texts (Tradition Packs)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+dependencies = [
+  "typer>=0.12",
+  "pydantic>=2.7",
+  "duckdb>=1.1",
+  "orjson>=3.10",
+  "indic-transliteration>=2.3.60",
+  "rapidfuzz>=3.9",
+  "networkx>=3.3",
+  "numpy>=1.26",
+]
+
+[project.urls]
+Repository = "https://github.com/HimanshuMohanty-Git24/visvarupa"  # compiled into index.json → the site's clone commands
+
+[project.scripts]
+visvarupa = "visvarupa.cli:app"
+
+[dependency-groups]
+dev = [
+    "pillow>=13.0.0",
+    "pytest>=8",
+ "ruff>=0.6",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["pipeline/visvarupa"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
