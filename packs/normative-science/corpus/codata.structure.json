@@ -1,0 +1,25 @@
+{
+  "books": {},
+  "corpus": "codata",
+  "levels": [
+    "table",
+    "section",
+    "constant"
+  ],
+  "sections": [],
+  "units": [
+    {
+      "path": "defining",
+      "verses": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "name": "SI defining constants"
+    }
+  ]
+}

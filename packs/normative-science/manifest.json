@@ -1,0 +1,61 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "CODATA 2022 complete listing (NIST), the seven SI defining constants",
+      "id": "codata",
+      "levels": ["table", "section", "constant"],
+      "passages": "corpus/codata",
+      "sources": ["src:nist-codata-2022"],
+      "structure": "corpus/codata.structure.json",
+      "title": "SI defining constants"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 claims: 7 exact rows from the CODATA 2022 table, each a defining constant of the SI since 2019",
+      "L2 relations: none yet — a definitional link (unit ↔ constant) needs the SI Brochure text, which is © BIPM"
+    ],
+    "pending": "Base-unit definitions from NIST SP 330 (public domain) and the definitional DEFINES relations; then unit conversions to Indian metrology (nādī, muhūrta) as ordinary claims, not bridges."
+  },
+  "id": "norm",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "NIST publication, public domain (US government work)"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "normative-science",
+  "sources": [
+    {
+      "id": "src:nist-codata-2022",
+      "author": "NIST",
+      "lang": "en",
+      "licence": "Public domain (US government work)",
+      "notes": "Fundamental Physical Constants — Complete Listing, 2022 CODATA adjustment. sha256 of the fetched table and the seven extracted rows are recorded in data/raw/normative-science/PROVENANCE.json.",
+      "redistribute": true,
+      "retrieved": "2026-12-04",
+      "role": "primary-text",
+      "sha256": "77fb90e66c40db3e6eb16630bc9c88e4c7c8beddbe5e71be406f2f26e3f67e67",
+      "title": "CODATA 2022 fundamental physical constants (NIST)",
+      "url": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt"
+    }
+  ],
+  "thesis": "Since 20 May 2019 the SI is defined by seven exact constants. Nothing else in metrology is canonical: every unit is derived from these numbers, which is the nearest modern analogue to a closed canon — normative, dated and revocable.",
+  "title": {
+    "en": "Normative Science — the SI defining constants",
+    "iast": "pramana-vijnana",
+    "sa": "प्रमाण"
+  },
+  "tradition": "metrology",
+  "ui": {
+    "accent": "#2E5A6B",
+    "accent_light": "#234653",
+    "default_view": "focus",
+    "featured": [],
+    "order": 21,
+    "plate": "plate-normative-science",
+    "short": "SI Constants"
+  },
+  "version": "0.1.0"
+}
