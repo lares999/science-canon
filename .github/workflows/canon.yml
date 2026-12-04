@@ -1,0 +1,31 @@
+name: canon
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: rebuild every corpus from the committed sources
+        run: |
+          python3 packs/science-pilot/tools/build_claims.py
+          python3 packs/normative-science/tools/build_constants.py
+
+      - name: the rebuild must be byte-identical to what is committed
+        run: git diff --exit-code
+
+      - name: pre-check - structure, loci, ids, bridges, ontology, verbatim grounding
+        run: |
+          python3 packs/science-pilot/tools/check_pack.py
+          python3 packs/normative-science/tools/check_pack.py
+
+      - name: exchange protocol round trip, with a tampered bundle that must be refused
+        run: python3 exchange/selftest.py
