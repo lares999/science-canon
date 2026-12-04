@@ -279,6 +279,10 @@ class Checker:
             if not self.preds.get(p_):
                 self.err(f"bridges.jsonl:{i}: unknown predicate {p_!r} (declare it in ontology.json)")
             for end in (s_, t_):
+                if "/" in end:  # global ref into another canon: address only, never resolved here
+                    if not re.match(r"^[a-z][a-z0-9-]*/[a-z][a-z0-9-]*:[a-z0-9]+(?:\.[a-z0-9]+)*$", end):
+                        self.err(f"bridges.jsonl:{i}: bad global ref {end!r}")
+                    continue
                 if end not in self.passages:
                     self.err(f"bridges.jsonl:{i}: endpoint {end!r} is not a committed claim")
             if s_ == t_:

@@ -72,6 +72,18 @@ CLAIMS = [
         "note": "Burgess's translation, p. 5.",
     },
     {
+        "corpus": "in",
+        "unit": "suryanote",
+        "verse": "1",
+        "quote": "the general law that everything must be made to revolve about the earth as a centre",
+        "work": "Burgess, note to the Sūrya-Siddhānta (1860)",
+        "claim": "The system requires every heavenly body to revolve about the earth as its centre.",
+        "status": "superseded",
+        "epoch": 500,
+        "source": "burgess_suryasiddhanta_1860.txt",
+        "note": "Burgess's own summary of the treatise's premise, not a translated verse; the note says so.",
+    },
+    {
         "corpus": "we",
         "unit": "euclid.1",
         "verse": "47",
@@ -135,6 +147,20 @@ BRIDGES = [
         "counts sixty nādīs to it, Herschel gives 23h 56m 4.09s and says in as many words that this is 'the period "
         "in which the earth makes one revolution on its axis'. The unit is the same; only the metrology differs "
         "(nādīs vs hours), and the values agree: 60 nādīs of 24 minutes = 24 sidereal hours.",
+    },
+    {
+        "id": "sci-003",
+        "s": "in:surya.1.12",
+        "t": "visvarupa/rv:1.164.11",
+        "relation": "analogy",
+        "why": "Both make time a numbered wheel: the Vedic riddle counts twelve spokes and seven hundred and twenty paired sons (days and nights) on the wheel of ṛta, the Siddhānta counts sixty nādīs to the sidereal day. The analogy is real and stops there: the hymn is a cosmology without a unit, the treatise is a metrology with a defined day. It is not an equivalence and not a precursor — the hymn does not measure the day, it numbers the year.",
+    },
+    {
+        "id": "sci-004",
+        "s": "in:suryanote.1",
+        "t": "we:herschel.1.2",
+        "relation": "contradicts",
+        "why": "Burgess states the treatise's premise as 'the general law that everything must be made to revolve about the earth as a centre'; Herschel states that the earth is 'divested by the astronomer of its attribute of fixity' and turns on its centre. The two cannot both be true. This is the relation the pilot exists to make visible: the tradition is not uniformly right, and a canon that hides this is not checkable.",
     },
 ]
 
