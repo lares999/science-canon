@@ -2,19 +2,19 @@
   "count": 3,
   "items": [
     {
-      "id": "norm:unit-definitions",
-      "kind": "pair-missing",
-      "note": "The seven base-unit definitions (second, metre, kilogram, ampere, kelvin, mole, candela) are not yet claims: the SI Brochure is © BIPM. NIST SP 330 reproduces them as a US government work and is the public-domain route; extract its text, then add seven claims and seven DEFINES relations."
-    },
-    {
-      "id": "norm:defines-predicate",
-      "kind": "ontology",
-      "note": "A definitional link (unit claim ↔ defining constant) needs a DEFINES predicate; the pack ontology declares none because no such claim exists yet."
+      "id": "norm:publish-aggregation",
+      "kind": "pipeline",
+      "note": "exchange/publish.py exports one pack at a time. A canon-wide bundle must collect the bridges.jsonl of every pack; until then the normative relations stay internal."
     },
     {
       "id": "norm:indian-metrology",
       "kind": "relation-gap",
-      "note": "Unit conversions to Indian metrology (1 nādī = 1440 s, 1 muhūrta = 48 min) are arithmetic claims, not bridges: they belong as claims in the `in` corpus with the conversion in props.claim, not as EQUIVALENT_TO edges."
+      "note": "Unit conversions to Indian metrology (1 nādī = 1440 s, 1 muhūrta = 48 min) are arithmetic claims, not bridges: they belong as claims in the `in` corpus with the conversion in props.claim."
+    },
+    {
+      "id": "norm:more-pairs",
+      "kind": "pair-missing",
+      "note": "EQUIVALENT candidates: π (Āryabhaṭa vs Archimedes, needs the Measurement of a Circle text), zero and negatives (Brahmagupta, Colebrooke 1817), √2 (Baudhāyana vs Euclid X)."
     }
   ]
 }

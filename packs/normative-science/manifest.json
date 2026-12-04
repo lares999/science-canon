@@ -4,19 +4,40 @@
     {
       "edition": "CODATA 2022 complete listing (NIST), the seven SI defining constants",
       "id": "codata",
-      "levels": ["table", "section", "constant"],
+      "levels": [
+        "table",
+        "section",
+        "constant"
+      ],
       "passages": "corpus/codata",
-      "sources": ["src:nist-codata-2022"],
+      "sources": [
+        "src:nist-codata-2022"
+      ],
       "structure": "corpus/codata.structure.json",
       "title": "SI defining constants"
+    },
+    {
+      "edition": "Definitions of SI Base Units (NIST), 2019 wording",
+      "id": "si",
+      "levels": [
+        "document",
+        "section",
+        "definition"
+      ],
+      "passages": "corpus/si",
+      "sources": [
+        "src:nist-si-definitions"
+      ],
+      "structure": "corpus/si.structure.json",
+      "title": "SI base-unit definitions"
     }
   ],
   "coverage": {
     "layers": [
-      "L1 claims: 7 exact rows from the CODATA 2022 table, each a defining constant of the SI since 2019",
-      "L2 relations: none yet — a definitional link (unit ↔ constant) needs the SI Brochure text, which is © BIPM"
+      "L1 claims: 7 exact CODATA rows (the defining constants) + 7 base-unit definitions in the 2019 wording",
+      "L2 relations: 7 DEFINES (constant → unit) + 1 ANALOGOUS_TO to the Sūrya-Siddhānta's definition of the day"
     ],
-    "pending": "Base-unit definitions from NIST SP 330 (public domain) and the definitional DEFINES relations; then unit conversions to Indian metrology (nādī, muhūrta) as ordinary claims, not bridges."
+    "pending": "Further EQUIVALENT pairs (π, zero, √2) and one cross-canon relation from a norm to a verse that actually matches."
   },
   "id": "norm",
   "licence": {
@@ -39,6 +60,19 @@
       "sha256": "77fb90e66c40db3e6eb16630bc9c88e4c7c8beddbe5e71be406f2f26e3f67e67",
       "title": "CODATA 2022 fundamental physical constants (NIST)",
       "url": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt"
+    },
+    {
+      "id": "src:nist-si-definitions",
+      "author": "NIST",
+      "lang": "en",
+      "licence": "Public domain (US government work)",
+      "notes": "Definitions of SI Base Units, the 2019 explicit-constant wording. The BIPM SI Brochure is the normative original but is © BIPM; this NIST page carries the same definitions as a US government work.",
+      "redistribute": true,
+      "retrieved": "2026-12-04",
+      "role": "primary-text",
+      "sha256": "09ddea4cf43113b0393dddb322c71d977ca191cd10b6b2b79fd164362236fbf0",
+      "title": "Definitions of SI Base Units (NIST)",
+      "url": "https://physics.nist.gov/cuu/Units/current.html"
     }
   ],
   "thesis": "Since 20 May 2019 the SI is defined by seven exact constants. Nothing else in metrology is canonical: every unit is derived from these numbers, which is the nearest modern analogue to a closed canon — normative, dated and revocable.",
@@ -57,5 +91,5 @@
     "plate": "plate-normative-science",
     "short": "SI Constants"
   },
-  "version": "0.1.0"
+  "version": "0.2.0"
 }

@@ -1,33 +1,29 @@
-# Normative Science — the seven SI defining constants
+# Normative Science — the SI defining constants and the base-unit definitions
 
-> **Thesis:** Since 20 May 2019 the SI is defined by seven exact constants. Nothing else in
-> metrology is canonical: every unit is derived from these numbers — the nearest modern analogue to a
-> closed canon, normative, dated and revocable.
+> **Thesis:** Since 20 May 2019 the SI is defined by seven exact constants, and every unit is
+> derived from them. That is the nearest modern analogue to a closed canon: normative, dated,
+> revocable.
 
 | | |
 | --- | --- |
-| corpus | `codata` |
-| claims | 7, one per defining constant, each a verbatim CODATA row |
-| source | NIST CODATA 2022 complete listing — public domain (US government) |
-| loci | `codata:defining.<n>` |
-| relations | 1, an `ANALOGOUS_TO` to the Sūrya-Siddhānta's definition of the day |
+| corpora | `codata` (7 constants), `si` (7 definitions) |
+| claims | 14, each a verbatim sentence from a public-domain NIST page |
+| sources | CODATA 2022 complete listing; Definitions of SI Base Units |
+| relations | 8 — 7 `DEFINES` (constant → unit), 1 `ANALOGOUS_TO` to the Sūrya-Siddhānta |
+| loci | `codata:defining.<n>`, `si:base.<n>` |
 
-## Why these seven
+## Two layers, deliberately separate
 
-The 2019 revision replaced the artefact kilogram and the fixed caesium hyperfine frequency as *the*
-definition of the second with a set of seven fixed constants. Everything else — volt, ohm, litre,
-newton — is now derived. That is what makes this the canon layer of the science canon: not a famous
-paper, but the normative text that decides what a unit *is*.
+**The constants** are the canon: seven rows from the CODATA table marked `(exact)`. Everything else
+in that table carries an uncertainty and is a *measurement*; the build refuses any row without
+`(exact)`, which keeps the normative layer from dissolving into the measured one.
 
-The table lists many more constants. Only the rows marked `(exact)` are defining; the others carry
-uncertainties and are measurements, not definitions. The build script refuses any row without
-`(exact)`, which keeps the canon layer distinct from the measured layer.
+**The definitions** say what those constants do: the fixed value of Δν(Cs) is what makes the second
+the second. They are taken from NIST's page, because the SI Brochure — the normative original — is
+© BIPM. NIST is a US government body; the wording is the same and the carrier is public domain.
 
-## Relation
-
-`codata:defining.1` (the second, fixed by the caesium transition) is `ANALOGOUS_TO` `in:surya.1.12`
-(the day, fixed by sixty nādīs). Same grammar — a counted natural cycle makes the unit — different
-mechanism. The argument says where it stops.
+The `DEFINES` edge between a constant and its unit is the first *definitional* relation in the canon,
+as opposed to an equivalence or an analogy.
 
 ## Run
 
@@ -39,6 +35,5 @@ uv run visvarupa validate packs/normative-science
 
 ## Provenance
 
-The upstream table's sha256 and the seven extracted rows are in
-`data/raw/normative-science/PROVENANCE.json` (gitignored). Re-fetch and compare before trusting a
-rebuild.
+Both upstream pages, their sha256 and the extracted texts are recorded in
+`data/raw/normative-science/` (gitignored). Re-fetch and compare before trusting a rebuild.

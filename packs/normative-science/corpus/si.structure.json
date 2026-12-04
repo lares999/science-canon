@@ -1,0 +1,25 @@
+{
+  "books": {},
+  "corpus": "si",
+  "levels": [
+    "document",
+    "section",
+    "definition"
+  ],
+  "sections": [],
+  "units": [
+    {
+      "path": "base",
+      "verses": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "name": "SI base-unit definitions"
+    }
+  ]
+}
